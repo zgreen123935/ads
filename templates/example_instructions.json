@@ -1,0 +1,58 @@
+{
+  "campaigns": [
+    {
+      "name": "Summer Sale Campaign",
+      "action": "Add",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize clicks",
+      "language": "en",
+      "location": "United States"
+    }
+  ],
+  "ad_groups": [
+    {
+      "campaign": "Summer Sale Campaign",
+      "name": "Running Shoes",
+      "action": "Add",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "2.50"
+    }
+  ],
+  "responsive_search_ads": [
+    {
+      "campaign": "Summer Sale Campaign",
+      "ad_group": "Running Shoes",
+      "headlines": [
+        "Best Running Shoes",
+        "Shop Summer Sale",
+        "Free Shipping Available",
+        "Top Rated Footwear",
+        "Limited Time Offer"
+      ],
+      "descriptions": [
+        "Discover our collection of premium running shoes. Shop now and save big!",
+        "Free shipping on orders over $50. Find your perfect fit today."
+      ],
+      "final_url": "https://example.com/running-shoes",
+      "path1": "shoes",
+      "path2": "running"
+    }
+  ],
+  "negative_keywords": [
+    {
+      "campaign": "Summer Sale Campaign",
+      "ad_group": "Running Shoes",
+      "keyword": "free",
+      "match_type": "Exact match"
+    },
+    {
+      "campaign": "Summer Sale Campaign",
+      "ad_group": "Running Shoes",
+      "keyword": "cheap",
+      "match_type": "Phrase match"
+    }
+  ]
+}

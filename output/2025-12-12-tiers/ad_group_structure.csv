@@ -1,0 +1,9 @@
+Campaign,Ad Group,Product,Tier,Keywords Count,Final URL,Path 1,Path 2,Recommended Bid Modifier
+S | Generic | CA | All Products | EN,CA | BB | Tier 1,Baseboard,Tier 1 (High Intent),812,https://getmysa.com/pages/thermostats/mysa-baseboard,baseboard,thermostat,+20%
+S | Generic | CA | All Products | EN,CA | BB | Tier 2,Baseboard,Tier 2 (Research),657,https://getmysa.com/pages/thermostats/mysa-baseboard,baseboard,thermostat,Standard
+S | Generic | CA | All Products | EN,CA | CHVAC | Tier 1,HVAC/Central,Tier 1 (High Intent),94,https://getmysa.com/products/smart-thermostat,smart,thermostat,+20%
+S | Generic | CA | All Products | EN,CA | CHVAC | Tier 2,HVAC/Central,Tier 2 (Research),54,https://getmysa.com/products/smart-thermostat,smart,thermostat,Standard
+S | Generic | CA | All Products | EN,CA | IF | Tier 1,In-Floor,Tier 1 (High Intent),218,https://getmysa.com/pages/thermostats/mysa-baseboard,in-floor,thermostat,+20%
+S | Generic | CA | All Products | EN,CA | IF | Tier 2,In-Floor,Tier 2 (Research),219,https://getmysa.com/pages/thermostats/mysa-baseboard,in-floor,thermostat,Standard
+S | Generic | CA | All Products | EN,CA | MS | Tier 1,Mini-Split,Tier 1 (High Intent),797,https://getmysa.com/pages/thermostats/mysa-ac,mini-split,thermostat,+20%
+S | Generic | CA | All Products | EN,CA | MS | Tier 2,Mini-Split,Tier 2 (Research),1350,https://getmysa.com/pages/thermostats/mysa-ac,mini-split,thermostat,Standard

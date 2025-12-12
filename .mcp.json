@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gomarble-google-ads": {
+      "type": "sse",
+      "url": "https://apps.gomarble.ai/mcp-api/sse"
+    }
+  }
+}

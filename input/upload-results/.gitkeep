@@ -1,0 +1,14 @@
+# Upload Results Folder
+
+Drop Google Ads upload results here for error analysis and auto-correction.
+
+Supported file types:
+- CSV export from Google Ads Editor
+- API error logs (JSON)
+- Bulk upload result files
+- Screenshots of errors
+
+The upload-error-handler agent will:
+1. Parse errors
+2. Generate corrected _v2 files
+3. Provide a summary report

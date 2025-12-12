@@ -1,0 +1,110 @@
+Row Type,Action,Keyword status,Level,Campaign,Ad group,Negative keyword,Match type
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,nest,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,nest thermostat,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,ecobee,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,ecobee thermostat,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,honeywell,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,honeywell thermostat,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,sensi,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,wyze,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,repair,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,install,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,installation,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,wiring diagram,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,troubleshoot,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,review,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,vs,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,compare,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,reddit,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,used,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,refurbished,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,cheap,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,free,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,baseboard,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,line voltage,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,240v,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,in floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,radiant floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,floor heating,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,mini split,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Phrase,ductless,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,nest,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,ecobee,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,honeywell,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,sensi,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,review,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,diy,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,install,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,wiring,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,used,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,baseboard,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,in floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,mini split,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | CHVAC | Exact,ductless,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,sensibo,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,cielo,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,ambi climate,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,nest,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,ecobee,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,install,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,installation,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,installer,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,repair,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,maintenance,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,review,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,reddit,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,used,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,refurbished,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,baseboard,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,line voltage,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,in floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,radiant floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,furnace,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,central air,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | Mini-Split | Phrase,24v,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,nest,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,ecobee,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,honeywell,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,stelpro,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,cadet,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,king electric,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,repair,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,replace baseboard,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,install baseboard,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,wiring diagram,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,troubleshoot,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,review,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,reddit,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,used,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,cheap,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,low voltage,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,24v,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,mini split,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,ductless,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,in floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,radiant floor,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,floor heating,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,furnace,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | BB | Phrase,central,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,nest,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,ecobee,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,honeywell,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,warmup,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,nuheat,Exact match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,install floor heating,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,installation service,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,installer,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,hydronic,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,boiler,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,pex,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,repair,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,review,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,reddit,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,used,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,baseboard,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,mini split,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,ductless,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,furnace,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,central air,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,24v,Phrase match
+Negative keyword,Add,Enabled,Ad group,S | Generic | CA | All Products | EN,CA | IF | Phrase,heat pump controller,Phrase match

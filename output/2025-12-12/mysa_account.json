@@ -1,0 +1,3855 @@
+{
+  "campaigns": [
+    {
+      "name": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "200.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2017-10-07",
+      "end_date": "[]"
+    },
+    {
+      "name": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "300.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2017-10-07",
+      "end_date": "[]"
+    },
+    {
+      "name": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "200.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2017-11-01",
+      "end_date": "[]"
+    },
+    {
+      "name": "Shop | CA | EN | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Shopping",
+      "budget": "500.00",
+      "bid_strategy_type": "Target ROAS",
+      "networks": "Google search",
+      "start_date": "2024-06-12",
+      "end_date": "[]"
+    },
+    {
+      "name": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "160.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-06-23",
+      "end_date": "[]"
+    },
+    {
+      "name": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-06-23",
+      "end_date": "[]"
+    },
+    {
+      "name": "S | QC | FR I Regional I HydroQ I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search;Search Partners",
+      "start_date": "2025-06-26",
+      "end_date": "[]"
+    },
+    {
+      "name": "Search | QC I Regional I HydroQ I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-06-25",
+      "end_date": "[]"
+    },
+    {
+      "name": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-06-25",
+      "end_date": "[]"
+    },
+    {
+      "name": "Search | QC FR I Regional I HydroQ  I MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-06-26",
+      "end_date": "[]"
+    },
+    {
+      "name": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "100.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-09-11",
+      "end_date": "[]"
+    },
+    {
+      "name": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Demand Gen",
+      "budget": "50.00",
+      "bid_strategy_type": "Maximize conversions",
+      "networks": "Google search;Search Partners;Display Network;Video Partners",
+      "start_date": "2025-09-15",
+      "end_date": "[]"
+    },
+    {
+      "name": "Shop | US | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Shopping",
+      "budget": "500.00",
+      "bid_strategy_type": "Target ROAS",
+      "networks": "Google search",
+      "start_date": "2025-11-26",
+      "end_date": "[]"
+    },
+    {
+      "name": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Search",
+      "budget": "160.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search",
+      "start_date": "2025-12-11",
+      "end_date": "[]"
+    },
+    {
+      "name": "PMAX I QC I Regional I HydroQ",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Performance Max",
+      "budget": "200.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search;Search Partners;Display Network",
+      "start_date": "2025-10-16",
+      "end_date": "[]"
+    },
+    {
+      "name": "PMAX I NA I Core Products I Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "campaign_type": "Performance Max",
+      "budget": "200.00",
+      "bid_strategy_type": "Maximize conversion value",
+      "networks": "Google search;Search Partners;Display Network",
+      "start_date": "2025-11-03",
+      "end_date": "[]"
+    }
+  ],
+  "ad_groups": [
+    {
+      "name": "Wifi Baseboard Thermostat - Wifi 1",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Nest Thermostat Baseboard - Nest1",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.78"
+    },
+    {
+      "name": "Smart Line Voltage Thermostat",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.20"
+    },
+    {
+      "name": "Nest Thermostat Baseboard",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Ecobee Thermostat Baseboard",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Nest Thermostat Line Voltage",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Mysa Review",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "3.50"
+    },
+    {
+      "name": "Wifi 240V Thermostat",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Wifi Thermostat Baseboard Heater",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Nest Thermostat Electric Baseboard",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "15.65"
+    },
+    {
+      "name": "High Voltage Smart Thermostat",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Dynamic Adgroup",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Dynamic",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Dynamic Brand",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Dynamic",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "AC - Targets",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.00"
+    },
+    {
+      "name": "Nest Thermostat Baseboard Heaters - Nest 2",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Wireless Baseboard Thermosat Electric Heat - Wireless",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Branded",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "3.00"
+    },
+    {
+      "name": "Wifi Baseboard Thermostat Electric Heat - Wifi 2",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Smart Baseboard Thermostat Heater - Smart 2",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Wifi Line Voltage Thermostat - Wifi 3",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Homekit Baseboard Thermostat - Homekit-baseboard",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Branded Search Queries",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Electric Baseboard Smart Thermostat",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "In Floor - Targets",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.00"
+    },
+    {
+      "name": "Baseboard - Targets",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.00"
+    },
+    {
+      "name": "Central HVAC",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Smart Baseboard Thermostat - Smart 1",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "Smart Line Voltage Thermostat - Smart 3",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "59.79"
+    },
+    {
+      "name": "S | CA | ALPHA | BASEBOARD | ENGLISH - dynamic ad group trial",
+      "campaign": "S | CA | Core I Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Dynamic",
+      "default_max_cpc": "1.99"
+    },
+    {
+      "name": "Wifi Thermostat Electric Baseboard Heat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "7.73"
+    },
+    {
+      "name": "Wifi Baseboard Thermostat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "12.74"
+    },
+    {
+      "name": "Wifi Baseboard Thermostat - Wifi 1",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "13.18"
+    },
+    {
+      "name": "Wifi 240V Thermostat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "12.77"
+    },
+    {
+      "name": "Smart Line Voltage Thermostat - Smart 3",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "10.01"
+    },
+    {
+      "name": "Branded Search Queries",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "In Floor - Targets",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.00"
+    },
+    {
+      "name": "AC - Targets",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.00"
+    },
+    {
+      "name": "Wifi Line Voltage Thermostat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "11.63"
+    },
+    {
+      "name": "Nest Thermostat Baseboard",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "5.26"
+    },
+    {
+      "name": "Smart Thermostat Baseboard",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "10.95"
+    },
+    {
+      "name": "Branded",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "3.50"
+    },
+    {
+      "name": "Wireless Thermostat Baseboard",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "6.67"
+    },
+    {
+      "name": "Nest Thermostat Line Voltage",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "14.50"
+    },
+    {
+      "name": "Ecobee Thermostat Baseboard",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "16.49"
+    },
+    {
+      "name": "Nest Thermostat Electric Baseboard",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "16.49"
+    },
+    {
+      "name": "S | US | ALPHA | BASEBOARD - dynamic ad group trail",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Dynamic",
+      "default_max_cpc": "12.07"
+    },
+    {
+      "name": "Mysa Review",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "3.50"
+    },
+    {
+      "name": "Mysa Review #3",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Wifi Baseboard Thermostat Heater",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "10.96"
+    },
+    {
+      "name": "Smart Thermostat Baseboard Heater",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "12.93"
+    },
+    {
+      "name": "Smart Line Voltage Thermostat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "16.08"
+    },
+    {
+      "name": "Homekit Baseboard Thermostat - Homekit-baseboard",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "14.58"
+    },
+    {
+      "name": "Smart Thermostat Electric Heat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "13.14"
+    },
+    {
+      "name": "high voltage smart thermostat",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "8.23"
+    },
+    {
+      "name": "Dynamic Brand",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Dynamic",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Dynamic Campaign",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Dynamic",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Baseboard - Targets",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.00"
+    },
+    {
+      "name": "Central HVAC",
+      "campaign": "S | US | EN | Core I  Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Thermostat Sans Fil Plinthe Electrique",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "42.45"
+    },
+    {
+      "name": "Thermostat Intelligent",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "37.06"
+    },
+    {
+      "name": "Thermostat Intelligent Plinthe Electrique",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "40.85"
+    },
+    {
+      "name": "Thermostat Connecte",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "22.61"
+    },
+    {
+      "name": "Nest Thermostat",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "42.56"
+    },
+    {
+      "name": "Thermostat Wifi",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "19.66"
+    },
+    {
+      "name": "Branded",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "100.00"
+    },
+    {
+      "name": "Thermostat Wifi Plinthe Electrique",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "35.21"
+    },
+    {
+      "name": "Thermostat Sans Fil",
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "4.00"
+    },
+    {
+      "name": "Mysa - Baseboards",
+      "campaign": "Shop | CA | EN | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.80"
+    },
+    {
+      "name": "Mysa - In-Floor Heating",
+      "campaign": "Shop | CA | EN | All Products | Generic",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.80"
+    },
+    {
+      "name": "Central HVAC",
+      "campaign": "Shop | CA | EN | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Mysa - Heat Pumps & AC",
+      "campaign": "Shop | CA | EN | All Products | Generic",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "1.80"
+    },
+    {
+      "name": "AC",
+      "campaign": "Shop | CA | EN | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "IF",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | CHVAC | Phrase",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | Mini-Split | Phrase",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "AC",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BB2",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | CHVAC | Exact",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BBL",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | IF | Phrase",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | BB | Phrase",
+      "campaign": "S | Generic | CA | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BBLite",
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BB2",
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "AC",
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "IF",
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BOFU I BB2",
+      "campaign": "S | QC | FR I Regional I HydroQ I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BOFU I BBL",
+      "campaign": "S | QC | FR I Regional I HydroQ I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BOFU I BB2",
+      "campaign": "Search | QC I Regional I HydroQ I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BOFU I BBL",
+      "campaign": "Search | QC I Regional I HydroQ I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "TOFU I Rebate",
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "MOFU",
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "TOFU I Non Branded/ Branded",
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "TOFU I Smart Home",
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "MOFU",
+      "campaign": "Search | QC FR I Regional I HydroQ  I MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Thermostat Rewards (TOFU)",
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BC Hydro Rewards( MOFU)",
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Energy Savings (TOFU)",
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Mysa + BCH ( MOFU)",
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "US I BB2",
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA I BB2 Lite",
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA I BB2",
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "US I BB2 Lite",
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "AC",
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BB2 Lite",
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "Baseboard",
+      "campaign": "Shop | US | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "2.00"
+    },
+    {
+      "name": "Central HVAC",
+      "campaign": "Shop | US | All Products | Generic",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BBL",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | CHVAC | Exact",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "AC",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "BB2",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "IF",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Paused",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | BB | Phrase",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | Mini-Split | Phrase",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | IF | Phrase",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    },
+    {
+      "name": "CA | CHVAC | Phrase",
+      "campaign": "S | Generic | US | All Products | EN",
+      "action": "Edit",
+      "status": "Enabled",
+      "ad_group_type": "Standard",
+      "default_max_cpc": "0.01"
+    }
+  ],
+  "responsive_search_ads": [
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Mysa Review",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Smart Baseboard Thermostats",
+        "30-Day Risk-Free Return Policy",
+        "Shop Mysa Smart Thermostats",
+        "Meet Mysa Smart Thermostats",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Take Control With Mysa",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "Save 26% On Your Energy Bill",
+        "Black Friday Sale On Now",
+        "Save Up to $50/Unit"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Automate your home heating with custom schedules that fit your daily routines.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Install Mysa easily in 15 minutes or less with in-app video guides and Support resources."
+      ],
+      "headline_positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        null
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-ca",
+      "path1": "smart-baseboard",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Mysa Review",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Smart Baseboard Thermostats",
+        "30-Day Risk-Free Return Policy",
+        "Shop Mysa Smart Thermostats",
+        "Meet Mysa Smart Thermostats",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Take Control With Mysa",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "Remote Thermostat Control",
+        "Baseboard Smart Thermostat",
+        "24/7 Mobile App Control"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Automate your home heating with custom schedules that fit your daily routines.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Install Mysa easily in 15 minutes or less with in-app video guides and Support resources."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-ca",
+      "path1": "smart-baseboard",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "AC - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostat",
+        "Save on Energy Bills in Winter",
+        "Stay Warm this Winter",
+        "30-Day Risk-Free Return Policy",
+        "Buy More, Save More Discounts",
+        "Take Control from Your Phone",
+        "Control, Comfort, Convenience",
+        "Mini-Split Heat PumpThermostat",
+        "Ditch the Dial for Mysa",
+        "Free Shipping On All Orders",
+        "Control Heat Pumps with Mysa",
+        "Heat Pump AC Smart Remote",
+        "Save on Energy Costs with Mysa",
+        "Stay Cozy and Reduce Costs",
+        "No Installation - Pair and Go"
+      ],
+      "descriptions": [
+        "Mysa for Heat Pumps replaces most LCD remotes for ductless mini-split heat pump units.",
+        "Winter is here. Stay cozy, reduce your energy footprint, and save money.",
+        "Say Goodbye to Your Heat Pump\u2019s Old, Inefficient LCD Remote for Good.",
+        "Control Mysa through Your Favourite Smart Home Platforms and Home Assistants"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-ac",
+      "path1": "mini-split",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Floor Heating Smart Thermostat",
+        "Risk Free for 30 Days",
+        "Save 26% On Your Energy Bill",
+        "Mysa Smart Thermostats",
+        "Electric In-Floor Thermostat",
+        "In-Floor Heating Thermostat",
+        "Smart In-Floor Thermostat",
+        "View Prices, Deals And Offers",
+        "1-Yr Energy Savings Guarantee",
+        "Free Shipping On All Orders"
+      ],
+      "descriptions": [
+        "Save 26% on your energy bill. Smart control over your in-floor heating.",
+        "Mysa generates in-depth energy reports to see how much you are spending - and saving.",
+        "Use the Mysa app to set a schedule for your thermostat in less than a minute.",
+        "Use Mysa to save money and control your line voltage electric radiant in-floor heating."
+      ],
+      "headline_positions": [
+        null,
+        null,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "final_url": "https://getmysa.com/products/mysa-in-floor-ca",
+      "path1": "thermostat",
+      "path2": "in-floor"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa for Air Conditioners",
+        "Make Your AC Smart With Mysa",
+        "Save Energy Effortlessly",
+        "Come Home to Comfort",
+        "Free Shipping on All Orders",
+        "1-Yr Energy Savings Guarantee",
+        "Take Control Remotely",
+        "Install Easily",
+        "Sleek. Smart. Control.",
+        "Shop Online Now",
+        "Mini-Split Thermostat",
+        "Mini-Split Controller",
+        "Mini-Split Wifi Remote",
+        "Mini-Split Remote"
+      ],
+      "descriptions": [
+        "Mysa for AC replaces most LCD remotes for window, portable, and ductless AC units.",
+        "Control Mysa through Your Favourite Smart Home Platforms and Home Assistants",
+        "Say Goodbye to Your Mini-Split\u2019s Old, Inefficient LCD Remote for Good.",
+        "A Premium, Canadian-Designed Smart Thermostat for Your Mini-Split Heat Pump."
+      ],
+      "headline_positions": [
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "final_url": "https://getmysa.com/products/mysa-ac-ca"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa LITE",
+        "Smart Baseboard Thermostats",
+        "30-Day Risk-Free Return Policy",
+        "Shop Mysa Smart Thermostats",
+        "Meet Mysa Smart Thermostats",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Take Control With Mysa",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "For Baseboard Heaters"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Smart Thermostat for Baseboard Heaters. Free Shipping & Free Returns.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Install Mysa easily in 15 minutes or less with in-app video guides and Support resources."
+      ],
+      "headline_positions": [
+        1,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3,
+        null,
+        null
+      ],
+      "description_positions": [
+        null,
+        2,
+        null,
+        null
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-lite-ca",
+      "path1": "mysa-lite",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Smart Baseboard Thermostats",
+        "30-Day Risk-Free Return Policy",
+        "Shop Mysa Smart Thermostats",
+        "Meet Mysa Smart Thermostats",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Take Control With Mysa",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Automate your home heating with custom schedules that fit your daily routines.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Install Mysa easily in 15 minutes or less with in-app video guides and Support resources."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-ca",
+      "path1": "smart-baseboard",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Smart Baseboard Thermostats",
+        "30-Day Risk-Free Return Policy",
+        "Shop Mysa Smart Thermostats",
+        "Meet Mysa Smart Thermostats",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Take Control With Mysa",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "Remote Thermostat Control",
+        "Baseboard Smart Thermostat",
+        "24/7 Mobile App Control"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Automate your home heating with custom schedules that fit your daily routines.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Install Mysa easily in 15 minutes or less with in-app video guides and Support resources."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-ca",
+      "path1": "smart-baseboard",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "In Floor - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa In-Floor Thermostat",
+        "Save on Energy Bills in Winter",
+        "New Lower Price",
+        "Easy-to-Use Mobile App",
+        "Electric In-Floor Thermostat",
+        "Smart In-Floor Thermostat",
+        "View Prices, Deals And Offers",
+        "1-Yr Energy Savings Guarantee",
+        "Free Shipping On All Orders",
+        "Comfort, Control, Convenience",
+        "In Floor Heat Smart Thermostat",
+        "Control from Anywhere",
+        "Integrates with SmartHome",
+        "Customizable Heating Schedule"
+      ],
+      "descriptions": [
+        "Save 26% on your energy bill. Smart control over your in-floor heating.",
+        "Winter is here. Stay cozy, save money, and help the planet.",
+        "Use the Mysa app to set a schedule for your thermostat in less than a minute.",
+        "Use Mysa to save money and control your line voltage electric radiant in-floor heating."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-in-floor",
+      "path1": "thermostat",
+      "path2": "in-floor"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Baseboard - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Electric Baseboard Thermostats",
+        "Save on Energy Bills in Winter",
+        "Buy More, Save More",
+        "30-Day Risk-Free Return Policy",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Free Shipping On All Orders",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "Remote Thermostat Control",
+        "Baseboard Smart Thermostat",
+        "Easy-To-Use Mobile App",
+        "Mysa Canada"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Winter is here. Stay cozy, save money, and help the planet.",
+        "Trusted By Hundreds Of Thousands Of Homes Powered By Mysa"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "smart-baseboard",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Baseboard - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostat LITE",
+        "Smart Baseboard Thermostats",
+        "Reduce Energy Bills in Winter",
+        "Shop Mysa Smart Thermostats",
+        "Wi-Fi Controlled Mysa Thermo",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Winter is Here - Stay Cozy",
+        "Control with Your Phone",
+        "Mysa Lite Thermo for Baseboard",
+        "Take Control of Your Heating",
+        "30-Day Risk-Free Return Policy",
+        "Control, Comfort, Convenience",
+        "Free Mobile App",
+        "Installs in 15 Minutes or Less"
+      ],
+      "descriptions": [
+        "Use the mobile app to control remotely - Save energy and money with smart home features",
+        "Smart Thermostat for Baseboard Heaters. Free Shipping & Free Returns.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Winter is here. Stay cozy, reduce your energy bill, and help green the planet."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite",
+      "path1": "mysa-lite",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | CA | Core I Brand",
+      "ad_group": "Central HVAC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostat",
+        "Mysa for Central HVAC",
+        "Central HVAC Control",
+        "WiFi Thermostat Upgrade",
+        "Lower HVAC Energy Use",
+        "Lower Your Bills",
+        "WiFi Heating & Cooling",
+        "15 Min Install",
+        "Save More Every Month",
+        "Even Home Temperatures",
+        "Control Temps by Phone",
+        "Remote Temp Control",
+        "Mysa Smart W-Fi Thermostat",
+        "Smart Thermostat Upgrade",
+        "Easy To Install"
+      ],
+      "descriptions": [
+        "Mysa Smart Thermostat for Central HVAC",
+        "Adjust your home\u2019s temperature from anywhere with WiFi control.",
+        "Better energy use through automated smart scheduling with Mysa smart thermostat",
+        "Smart app control for instant heating and cooling changes."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-thermostat",
+      "path1": "smart",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "In Floor - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa In-Floor Smart Thermostat",
+        "Reduce Energy Bills",
+        "New Lower Price",
+        "Risk-Free for 30 Days",
+        "Keep Your Floors Warm and Cozy",
+        "In-Floor Heating Thermostat",
+        "Smart In-Floor Thermostat",
+        "Save 26% On Your Energy Bill",
+        "1-Yr Energy Savings Guarantee",
+        "Free Shipping On All Orders",
+        "Comfort, Control & Convenience",
+        "Mysa In-Floor Thermostat",
+        "Easy to use Mysa App",
+        "Winter is Here - Stay Cozy",
+        "Save Money and Conserve Energy"
+      ],
+      "descriptions": [
+        "Save 26% on your energy bill. Smart control over your in-floor heating.",
+        "Winter is here. Stay cozy, reduce energy bills, and support the planet.",
+        "Use the Mysa app to set a schedule for your thermostat in less than a minute.",
+        "Use Mysa to save money and control your line voltage electric radiant in-floor heating."
+      ],
+      "final_url": "https://getmysa.com/en-us/pages/thermostats/mysa-thermostat",
+      "path1": "thermostat",
+      "path2": "in-floor"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "AC - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Get Remote Heat Pump Control",
+        "Reduce Energy Bills",
+        "Stay Warm This Winter",
+        "1-Yr Energy Savings Guarantee",
+        "Take Control from Your Phone",
+        "Smart Mini-Split Controller",
+        "Buy More, Save More.",
+        "Smart Heat Pump Controller",
+        "Mysa Smart Heat Pump Remote",
+        "Free Shipping on All Orders",
+        "Heat Pump AC Smart Remote",
+        "Be Winter Ready With Mysa",
+        "Cut Your Winter Heat Bills",
+        "Save On Your Heating Costs",
+        "Mysa for Mini-Split Heat Pumps"
+      ],
+      "descriptions": [
+        "Winter is here. Stay cozy, reduce energy bills, and support the planet.",
+        "No installation needed. Just point and pair.",
+        "Ditch your remote. Gain comfort, control, and convenience this winter.",
+        "Control Mysa through Your Favourite Smart Home Platforms and Home Assistants"
+      ],
+      "final_url": "https://getmysa.com/products/mysa-ac",
+      "path1": "mini-split",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Smart Baseboard Thermostat",
+        "Customized Heating Schedules",
+        "Stay In Control From Anywhere",
+        "WiFi Enabled Smart Thermostat",
+        "Control Your Heaters Remotely",
+        "Control From Your Smartphone",
+        "Improve Your Home's Comfort",
+        "Ditch The Dial Thermostat",
+        "Energy Savings Guaranteed",
+        "Free Shipping on All Orders",
+        "Integrate With Your Smart Home",
+        "Remote Thermostat Control"
+      ],
+      "descriptions": [
+        "Take control of your baseboard thermostat and your electricity Bill. Start saving today.",
+        "Simplify your life with a smart thermostat - easy to use & saves you money.",
+        "Save up to 26% on your energy Bill. Smart control over your electric baseboard heater.",
+        "Replace your old thermostats with mysas to make your electric baseboard heaters smart."
+      ],
+      "final_url": "https://getmysa.com/",
+      "path1": "mysa",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "Mysa Review",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Smart Baseboard Thermostat",
+        "Customized Heating Schedules",
+        "Stay In Control From Anywhere",
+        "WiFi Enabled Smart Thermostat",
+        "Control Your Heaters Remotely",
+        "Control From Your Smartphone",
+        "Improve Your Home's Comfort",
+        "Ditch The Dial Thermostat",
+        "Energy Savings Guaranteed",
+        "Free Shipping on All Orders",
+        "Integrate With Your Smart Home",
+        "Remote Thermostat Control",
+        "Cozy Holiday Sale",
+        "Save Up To $20/unit"
+      ],
+      "descriptions": [
+        "Take control of your baseboard thermostat and your electricity Bill. Start saving today.",
+        "Simplify your life with a smart thermostat - easy to use & saves you money.",
+        "Save up to 26% on your energy Bill. Smart control over your electric baseboard heater.",
+        "Replace your old thermostats with mysas to make your electric baseboard heaters smart."
+      ],
+      "final_url": "https://getmysa.com/",
+      "path1": "mysa",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "Baseboard - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostats",
+        "Reduce Your Energy Bills",
+        "Stay Warm This Winter",
+        "Buy More, Save More Discounts",
+        "30-Day Risk-Free Return Policy",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "Take Control With Mysa",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "Remote Thermostat Control",
+        "Baseboard Smart Thermostat",
+        "Mysa for Electric Baseboard",
+        "Mysa Line Voltage Thermostat"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Built For Real Homes and Real Savings. Easy Installation in 15 Minutes",
+        "Mysa the WiFi thermostat made for baseboard heaters."
+      ],
+      "final_url": "https://getmysa.com/en-us/pages/thermostats/mysa-baseboard",
+      "path1": "smart-baseboard",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "Baseboard - Targets",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostat LITE",
+        "Reduce Your Energy Bills",
+        "Stay Warm This Winter",
+        "Buy more, save more discounts",
+        "Save More with Utility Rebates",
+        "Energy Savings with Mysa",
+        "Ditch The Dial For Mysa",
+        "30-Day Risk-Free Return Policy",
+        "Control Your Heaters Remotely",
+        "Designed For Baseboard Heaters",
+        "Take Control of Your Heating",
+        "For Baseboard Heaters",
+        "Mysa Baseboard Thermostat",
+        "Easy-To-Use Mysa App",
+        "Comfort, Control & Convenience"
+      ],
+      "descriptions": [
+        "Adjust your thermostat settings on the go using Mysa\u2019s 100% free mobile app.",
+        "Best Value in Smart Thermostats for Baseboard Heaters. Free Shipping & Free Returns.",
+        "Save up to 26% on your electricity bill by heating your home only when needed.",
+        "Winter is here. Stay cozy, reduce energy bills, and support the planet."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-lite",
+      "path1": "mysa-lite",
+      "path2": "thermostats"
+    },
+    {
+      "campaign": "S | US | EN | Core I  Brand",
+      "ad_group": "Central HVAC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Thermostat",
+        "Mysa for Central HVAC",
+        "Central HVAC Control",
+        "WiFi Thermostat Upgrade",
+        "Lower HVAC Energy Use",
+        "Lower Your Bills",
+        "WiFi Heating & Cooling",
+        "15 Min Install",
+        "Save More Every Month",
+        "Even Home Temperatures",
+        "Control Temps by Phone",
+        "Remote Temp Control"
+      ],
+      "descriptions": [
+        "Mysa Smart Thermostat for Central HVAC",
+        "Adjust your home\u2019s temperature from anywhere with WiFi control.",
+        "Better energy use through automated smart scheduling with Mysa smart thermostat",
+        "Smart app control for instant heating and cooling changes."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-thermostat",
+      "path1": "central",
+      "path2": "hvac"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Sans Fil Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat Mysa: sans fil",
+        "Compatible avec les plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://go.getmysa.com/thermostat-fr/?utm_source=adwords&utm_campaign=fr-a&utm_content=sans-fil-plinthe&utm_medium=cpc",
+      "path1": "thermostat",
+      "path2": "sans fil"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat intelligent",
+        "\u00c9conomisez de l'\u00e9nergie"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Finalement, il y'a",
+        "Mysa:Un thermostat intelligent",
+        "pour les plinthes \u00e9lectriques"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-intelligent&utm_source=adwords&utm_medium=cpc",
+      "path1": "thermostat",
+      "path2": "intelligent"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "\u00c9conomisez de l'\u00e9nergie",
+        "Thermostat intelligent"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-intelligent&utm_source=adwords&utm_medium=cpc"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: Thermostat Intelligent",
+        "Controlez Votre Thermostat"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-intelligent&utm_source=adwords&utm_medium=cpc",
+      "path1": "thermostat",
+      "path2": "intelligent"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: Thermostat Intelligent",
+        "Controlez Votre Plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-intelligent&utm_source=adwords&utm_medium=cpc",
+      "path1": "thermostat",
+      "path2": "intelligent"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: thermostat intelligent",
+        "pour les plinthes \u00e9lectriques",
+        "Compatible avec 240V"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Compatible avec les plinthes",
+        "Mysa: Thermostat Intelligent"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "intelligent"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Intelligent Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Finalement, il y'a Mysa",
+        "Un thermostat intelligent",
+        "pour les plinthes \u00e9lectriques"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "intelligent"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Connecte",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: thermostat intelligent",
+        "Contr\u00f4lez vos plinthes",
+        "Compatible avec 240V"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Connecte",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: Un thermostat connect\u00e9",
+        "pour les plinthes electriques"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "connecte"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Connecte",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat Mysa",
+        "Un Thermostat Connect\u00e9"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "connecte"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Nest Thermostat",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Nest n'est pas compatible avec",
+        "les plinthes \u00e9lectriques",
+        "Mais Mysa l'est"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent?utm_campaign=fr-a&utm_content=nest-thermostat&utm_medium=cpc&utm_source=adwords",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Nest Thermostat",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: Nest pour les plinthes",
+        "Un thermostat connect\u00e9",
+        "compatible avec les plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://go.getmysa.com/thermostat-fr/?utm_campaign=fr-a&utm_content=nest-thermostat&utm_medium=cpc&utm_source=adwords",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Nest Thermostat",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: L'Alternative Pour Nest",
+        "Compatible Avec Les Plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://go.getmysa.com/thermostat-fr/?utm_campaign=fr-a&utm_content=nest-thermostat&utm_medium=cpc&utm_source=adwords",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat via wifi de Mysa",
+        "Contr\u00f4le \u00e0 distance"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Contr\u00f4le \u00e0 distance",
+        "Thermostat via wifi de Mysa"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-wifi&utm_medium=cpc&utm_source=adwords"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat Wifi Mysa",
+        "Un Thermostat Intelligent"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-wifi&utm_medium=cpc&utm_source=adwords",
+      "path1": "thermostat",
+      "path2": "wifi"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat via wifi de Mysa",
+        "Achetez maintenant"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_campaign=fr-a&utm_content=thermostat-wifi&utm_medium=cpc&utm_source=adwords"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: thermostat intelligent",
+        "compatible avec les plinthes",
+        "\u00c9conomisez 20 $ sur Mysa"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Un thermostat sans fil",
+        "compatible avec les plinthes",
+        "Mysa: Thermostat Intelligent"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Vente du Vendredi fou de Mysa",
+        "Plus Grande Vente De L'ann\u00e9e",
+        "$99 Unit\u00e9 Aucun Achat Minimum"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Soldes du temps des F\u00eates Mysa",
+        "Thermostats intelligents 99 $",
+        "Soldes boxing day de Mysa"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat wifi: Mysa",
+        "99 $ par unit\u00e9",
+        "Achetez maintenant"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "vendredi-noir",
+      "path2": "mysa-baseboard"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "\u00c9v\u00e9nement Soldes en F\u00eates Mysa",
+        "Thermostats intelligents 99 $",
+        "Soldes Apr\u00e8s-No\u00ebl Maintenant"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: thermostat intelligent",
+        "compatible avec les plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: thermostat intelligent",
+        "99 $ \u00e0 l'achat de 3 ou plus"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Vente du Vendredi fou de Mysa",
+        "$99 Unit\u00e9 Aucun Achat Minimum",
+        "Plus Grande Vente De L'ann\u00e9e"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Soldes du temps des F\u00eates Mysa",
+        "\u00c9conomisez 50 $ Par thermostat",
+        "Soldes boxing day de Mysa"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa: Introduisant le meilleur",
+        "thermostat intelligent"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "\u00c9v\u00e9nement Soldes en F\u00eates Mysa",
+        "Obtenez des Mysa pour 99 $",
+        "Soldes Apr\u00e8s-No\u00ebl Maintenant"
+      ],
+      "descriptions": [],
+      "final_url": "https://shop.getmysa.com/products/mysa-baseboard?fr=1",
+      "path1": "thermostat",
+      "path2": "plinthe"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Branded",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Thermostats intelligents Mysa",
+        "Installation facile en 15 min",
+        "Reste au chaud cet hiver",
+        "\u00c9conomie d'\u00e9nergie garantie",
+        "Oubliez le thermostat \u00e0 cadran",
+        "Cr\u00e9er l'horaire de chauffage",
+        "Livraison gratuite",
+        "Thermostat Intelligent Wifi",
+        "Contr\u00f4le \u00e0 distance",
+        "Contr\u00f4lez votre chauffage",
+        "Maison intelligente",
+        "Confort 24/7, toute l'ann\u00e9e",
+        "Prenez le contr\u00f4le avec Mysa",
+        "Modernisez vos thermostats",
+        "Contr\u00f4le de votre t\u00e9l\u00e9phone"
+      ],
+      "descriptions": [
+        "Restez au chaud, \u00e9conomisez de l'argent et soutenez la plan\u00e8te.",
+        "Contr\u00f4lez toute votre maison \u00e0 partir de votre appareil Android ou IOS.",
+        "Int\u00e9grez Mysa \u00e0 votre plateforme et assistant domestique intelligent pr\u00e9f\u00e9r\u00e9.",
+        "Associez-le \u00e0 vos assistants vocaux et int\u00e9grations domestiques intelligentes pr\u00e9f\u00e9r\u00e9s."
+      ],
+      "final_url": "https://getmysa.com/fr",
+      "path1": "thermostat",
+      "path2": "intelligent"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa est un thermostat",
+        "compatible avec les plinthes",
+        "connecte tout moment via wifi"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "wifi"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Thermostat wifi: Mysa",
+        "compatible avec les plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "wifi"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Wifi Plinthe Electrique",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Voulez-vous le contr\u00f4le de",
+        "votre plinthes \u00e9lectriques"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "wifi"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Sans Fil",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Finalement, voici",
+        "Mysa: Thermostat intelligent",
+        "contr\u00f4lez vos plinthes"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_source=adwords&utm_campaign=fr-a&utm_medium=cpc&utm_content=thermostat-sans-fil"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Sans Fil",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Un Thermostat Sans Fil",
+        "Mysa: Thermostat Intelligent"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/",
+      "path1": "thermostat",
+      "path2": "sans fil"
+    },
+    {
+      "campaign": "S | CA | FR  | Core I  Brand",
+      "ad_group": "Thermostat Sans Fil",
+      "action": "Edit",
+      "status": "Paused",
+      "headlines": [
+        "Mysa est un thermostat",
+        "intelligent sans fils qui peux",
+        "economiser 26% de l'energie"
+      ],
+      "descriptions": [],
+      "final_url": "https://try.getmysa.com/fr/thermostat-intelligent/?utm_source=google&utm_campaign=fr-a&utm_medium=cpc&utm_content=thermostat-sans-fil",
+      "path1": "thermostat",
+      "path2": "sans fil"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "IF",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa In-Floor Thermostat",
+        "Control In-Floor Heat Mysa",
+        "Energy Smart Floor Heat",
+        "Modern Thermostat for Floors",
+        "Save Money with Smart Heat",
+        "Easy In-Floor Heat Control",
+        "Zero Set Up Stress",
+        "Fast Shipping & Support",
+        "Designed in Canada",
+        "Remote access. Easy install",
+        "Line Voltage Smart Thermostat",
+        "Best Reviewed Thermostat",
+        "Mysa For Electric In-Floor",
+        "View Prices, Deals And Offers",
+        "Mysa Smart Thermostat"
+      ],
+      "descriptions": [
+        "Mysa offers energy savings guarantee.",
+        "Modern smart control for electric in-floor heating.",
+        "Easy app control for in-floor heat \u2014 comfort meets savings.",
+        "Save energy & stay cozy with Mysa smart in-floor heating control."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "IF",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Floor Heating",
+        "Smart Heat with Mysa",
+        "Energy Smart Floor Heat",
+        "Save Energy with Smart Heat",
+        "Control Floor Heat from App",
+        "Programmable Floor Thermostat",
+        "Highly Recommended Thermostat",
+        "Line Voltage Smart Thermostat",
+        "Fast Shipping & Support",
+        "Reliable, Fast, and Trusted",
+        "Smart Thermostat for Floors",
+        "Best Reviewed Thermostat",
+        "Programmed Floor Thermostat",
+        "Reliable Mysa Thermostats",
+        "Install Mysa for Comfort"
+      ],
+      "descriptions": [
+        "The best-reviewed thermostat\u2014hundreds of happy customers agree.",
+        "Mysa delivers comfort and great customer service.",
+        "Mysa: The Most Advanced Smart Thermostat for Electric In-Floor Heating.",
+        "Control your in-floor heating from anywhere with Mysa\u2019s smart thermostat."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "CA | CHVAC | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "{KeyWord:Smart Thermostat}",
+        "Check System Compatibility",
+        "Smart Thermostat",
+        "Shop Mysa Thermostats",
+        "24V Smart WiFi Thermostat",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Free C-Wire Adapter"
+      ],
+      "descriptions": [
+        "Get a smart thermostat with app control that works with most 24V HVAC systems. Shop Mysa!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with 95% of furnaces and heat pumps. Free C-wire adapter included. Easy install",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/products/smart-thermostat",
+      "path1": "smart",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "CA | Mini-Split | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smart Mini Split Control",
+        "Mini Split | Mysa",
+        "Shop Mini Split Controllers",
+        "Check System Compatibility",
+        "{KeyWord:Smart Controller}",
+        "Mysa: Easier Than You Think",
+        "Works With Most Brands",
+        "WiFi Ductless Controller",
+        "Smart Ductless Thermostat",
+        "Mysa for Mini-Splits",
+        "Universal IR Controller",
+        "Get Started For Free",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "No Wiring Required"
+      ],
+      "descriptions": [
+        "Add smart control to your mini-split. Works with most ductless brands. No wiring needed!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa uses IR to control your ductless system. Climate+ maintains your exact temperature.",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-ac",
+      "path1": "mini-split",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Buy More, Save More Discounts",
+        "Mysa Smart Thermostat",
+        "Mysa for Mini-Split Heat Pumps",
+        "Heat Pump AC Smart Remote",
+        "Control Heat Pumps with Mysa",
+        "Smarter AC with Mysa",
+        "Control AC with Mysa",
+        "Stay Cool, Save Energy",
+        "Smart Mini-Split Control",
+        "App-Based AC Control",
+        "Smart AC Temp Control",
+        "Upgrade Your AC Control",
+        "Easy Setup",
+        "Buy Now",
+        "Best WiFi Heat Pump Controller"
+      ],
+      "descriptions": [
+        "Top-rated thermostat, fast delivery, and exceptional customer service.",
+        "Made for Canadians \u2014 a smart AC thermostat that saves energy.",
+        "Mysa Smart Thermostat: Control Your AC from Anywhere.",
+        "Smart AC control for more comfort and less cost."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-ac",
+      "path1": "ac"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart AC Control",
+        "Mysa WiFi AC Thermostat",
+        "Smart AC Remote Control",
+        "WiFi Control for AC",
+        "Best WiFi Heat Pump Controller",
+        "Energy-Saving AC Control",
+        "Control AC from Phone",
+        "Fast Shipping & Support",
+        "Remote access. Easy install",
+        "Easy install. Utility rebates",
+        "Mysa for Mini-Split Heat Pumps",
+        "Control Heat Pumps with Mysa",
+        "Mini-Split Heat PumpThermostat",
+        "Free Shipping On All Orders",
+        "Heat Pump AC Smart Remote"
+      ],
+      "descriptions": [
+        "Control your AC from anywhere with Mysa\u2019s smart WiFi thermostat.",
+        "Smart, app-based control for mini-split, portable, and window AC units.",
+        "Mysa Smart Thermostat for Ductless Mini-Split Heat Pumps",
+        "Heat Pumps Sense Temperature at the Unit - Mysa Senses It Where You Are"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-ac",
+      "path1": "ac"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa For Electric Baseboard",
+        "Baseboard Smart Thermostat",
+        "Electric Baseboard Thermostats",
+        "Mysa smart thermostat",
+        "Mysa for Baseboard Heat",
+        "Smarter Heat with Mysa",
+        "Smart Line Voltage Heat",
+        "Excellent Customer Support",
+        "Control Heat from Phone",
+        "App-Controlled Heating",
+        "Smart Electric Thermostat",
+        "Baseboard Heat, Smarter",
+        "Sleek Design",
+        "11,000 5-Star Reviews",
+        "Buy Now"
+      ],
+      "descriptions": [
+        "Upgrade to a WiFi baseboard thermostat & save energy.",
+        "Up to 25% energy savings\u2014backed by real customer reviews.",
+        "Top-rated smart thermostat for electric baseboards in Canada.",
+        "Cut heating costs with Mysa\u2019s smart baseboard heater thermostat."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa smart thermostat",
+        "Control heat with Mysa",
+        "Smart baseboard control",
+        "WiFi baseboard thermostat",
+        "Shop Mysa for baseboards Now",
+        "Highly recommended thermostat",
+        "Up to 25% energy savings",
+        "Electric heat made smart",
+        "Programmable thermostat",
+        "Easy to install",
+        "Buy now",
+        "Smart thermostat for baseboard",
+        "Designed in Canada",
+        "Easy install. Utility rebates",
+        "Remote access. Easy install"
+      ],
+      "descriptions": [
+        "Why 20,000+ Canadians switched to Mysa.",
+        "Canada's best rated smart thermostat for baseboard heating.",
+        "If you have the old dial thermostats\u2026 Buy these now.",
+        "Control heating from your phone with a smart thermostat."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "CA | CHVAC | Exact",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "{KeyWord:Smart Thermostat}",
+        "Smart Thermostat",
+        "Check System Compatibility",
+        "Shop Mysa Thermostats",
+        "Works With Most HVAC Systems",
+        "Smart Home Thermostat",
+        "24V Smart WiFi Thermostat",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Free C-Wire Adapter",
+        "WiFi Connection",
+        "Easy install. Utility rebates",
+        "Remote access. Easy install"
+      ],
+      "descriptions": [
+        "Get a smart thermostat with app control that works with most 24V HVAC systems. Shop Mysa!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with 95% of furnaces and heat pumps. Free C-wire adapter included. Easy install",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/products/smart-thermostat",
+      "path1": "smart",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "BBL",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Lite for Baseboards",
+        "Control Heat: Mysa Lite",
+        "WiFi Baseboard Lite",
+        "Smart Heat, Smart Price",
+        "Lite Baseboard Control",
+        "Save Energy, Stay Cozy",
+        "Smart Line Voltage Heat",
+        "WiFi Baseboard Thermostat",
+        "Immediate Energy Savings",
+        "Fast Shipping & Support",
+        "Mysa Smart Thermostat LITE",
+        "Designed in Canada",
+        "Easy install. Utility rebates",
+        "Remote access. Easy install",
+        "Utility rebates"
+      ],
+      "descriptions": [
+        "Mysa Lite: the WiFi thermostat made for baseboard heaters.",
+        "Smarter baseboard heating\u2014trusted by thousands across Canada.",
+        "Mysa awarded as fastest growing company.",
+        "Save energy and stay cozy with smart baseboard control."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "BBL",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "For Electric Baseboard Heaters",
+        "Mysa Smart Thermostats",
+        "Mysa Lite Thermostat",
+        "Smart Heat with Mysa Lite",
+        "Control Heat from Phone",
+        "Smart Home Heat Control",
+        "Baseboard Heat Smarter",
+        "Highly Recommended Thermostat",
+        "Ease of Use",
+        "Electric Heat Made Smart",
+        "Buy now",
+        "Easy to Install",
+        "Buy Thermostat",
+        "Mysa Smart W-Fi Thermostat",
+        "Mysa - Smart Thermostats"
+      ],
+      "descriptions": [
+        "Top-rated smart thermostat with hundreds of 5-star reviews",
+        "Smart heating made simple\u2014Canada\u2019s #1 for baseboard control.",
+        "Mysa Lite: the WiFi thermostat made for baseboard heaters.",
+        "Save energy & control heat anywhere with Mysa Lite."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "CA | IF | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smart Floor Thermostat",
+        "Floor Heating | Mysa",
+        "Shop Mysa Thermostats",
+        "Check System Compatibility",
+        "{KeyWord:Smart Thermostat}",
+        "Mysa: Easier Than You Think",
+        "Works With Your Floor Sensor",
+        "Smart Floor Heat Thermostat",
+        "WiFi Radiant Floor Control",
+        "Mysa for In-Floor Heat",
+        "Get Started For Free",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Built-In GFCI Protection"
+      ],
+      "descriptions": [
+        "Get a smart thermostat that works with electric in-floor heating. Built-in GFCI. Shop Mysa",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with your existing floor sensor. Floor temp limits protect your flooring.",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "in-floor",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | CA | All Products | EN",
+      "ad_group": "CA | BB | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smart Baseboard Thermostat",
+        "Baseboard Thermostat | Mysa",
+        "Shop Mysa Thermostats",
+        "Check Heater Compatibility",
+        "{KeyWord:Smart Thermostat}",
+        "Mysa: Easier Than You Think",
+        "Works With 240V Systems",
+        "WiFi Baseboard Thermostat",
+        "Line Voltage Thermostat",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Save Up to 26% on Heat"
+      ],
+      "descriptions": [
+        "Get a smart thermostat that works with 240V baseboard heaters. Save up to 26%. Shop Mysa!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with most line voltage systems. Built-in energy monitoring. 15-min install.",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "baseboard",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "BBLite",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Thermostat Mysa Lite",
+        "Mysa Lite \u2013 Chauffage Smart",
+        "Contr\u00f4lez la chaleur mobile",
+        "Thermostat \u00c9lectrique Lite",
+        "Thermostat Smart \u00e0 Domicile",
+        "Plinthes Chauffage Intelligent",
+        "Meilleurs Thermostats",
+        "Achetez Maintenant",
+        "Plinthes \u00c9lectriques",
+        "Mysa Lite Plinthes",
+        "Programme Thermostat",
+        "Thermostat Application Mobile",
+        "Contr\u00f4le Thermostat Distance"
+      ],
+      "descriptions": [
+        "Thermostat intelligent le mieux not\u00e9 avec des centaines d\u2019avis 5 \u00e9toiles",
+        "Le chauffage intelligent simplifi\u00e9 \u2014 #1 au Canada pour le contr\u00f4le des plinthes",
+        "Mysa Lite : le thermostat WiFi con\u00e7u pour les plinthes chauffantes",
+        "\u00c9conomisez de l\u2019\u00e9nergie et contr\u00f4lez la chaleur o\u00f9 que vous soyez avec Mysa Lite."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "BBLite",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Lite Plinthes",
+        "Chaleur : Mysa Lite",
+        "Plinthes WiFi Lite",
+        "Chaleur & Prix Malins",
+        "Contr\u00f4le Plinthes Lite",
+        "Programme Thermostat",
+        "Chauffage Tension Ligne",
+        "Thermostat WiFi Plinthes",
+        "\u00c9conomies Imm\u00e9diates",
+        "Livraison & Support Rapide",
+        "Plinthes \u00c9lectriques",
+        "Mysa Lite \u2013 Chauffage Smart",
+        "Thermostat Smart \u00e0 Domicile",
+        "Contr\u00f4le Thermostat Distance",
+        "Meilleurs Thermostat"
+      ],
+      "descriptions": [
+        "Chauffage par plinthes plus intelligent \u2014 approuv\u00e9 par des milliers de Canadiens.",
+        "Entreprise \u00e0 la croissance la plus rapide prim\u00e9e.",
+        "Mysa Lite : le thermostat WiFi con\u00e7u pour les plinthes chauffantes.",
+        "\u00c9conomisez de l\u2019\u00e9nergie et restez au chaud gr\u00e2ce au contr\u00f4le intelligent des plinthes."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa pour plinthes chauff",
+        "Chauffage + Smart avec Mysa",
+        "Chauffage Tension de Ligne",
+        "Excellent service client",
+        "Contr\u00f4lez via votre t\u00e9l\u00e9phone",
+        "Chauffage via application",
+        "Thermostat \u00c9lectrique Smart",
+        "Plinthes + Chauffage Fut\u00e9",
+        "Design \u00c9l\u00e9gant",
+        "11 000 Avis 5 \u00c9toiles",
+        "Achetez Maintenant"
+      ],
+      "descriptions": [
+        "Jusqu\u2019\u00e0 25 % d\u2019\u00e9conomies d\u2019\u00e9nergie \u2014 appuy\u00e9es par de vrais avis clients.",
+        "Thermostat intelligent le mieux not\u00e9 pour plinthes \u00e9lectriques au Canada.",
+        "Thermostats intelligents pour plinthes chauffantes connect\u00e9s en WiFi par Mysa.",
+        "R\u00e9duisez vos co\u00fbts de chauffage avec le thermostat intelligent de Mysa pour plinthes."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-baseboard",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Thermostat Intelligent Mysa",
+        "Contr\u00f4lez la Chaleur avec Mysa",
+        "Thermostat Tr\u00e8s Recommand\u00e9",
+        "Thermostat Programmable",
+        "thermostat pour maison",
+        "Achetez-les Maintenant",
+        "Plinthes Chauffantes",
+        "Simplifiez-Vous La Vie",
+        "Chauffage + Smart avec Mysa",
+        "Thermostat \u00c9lectrique Smart",
+        "Mysa pour plinthes chauff",
+        "Plinthes + Chauffage Fut\u00e9",
+        "Contr\u00f4lez via votre t\u00e9l\u00e9phone",
+        "11 000 Avis 5 \u00c9toiles",
+        "thermostat intelligent prix"
+      ],
+      "descriptions": [
+        "Pourquoi plus de 20 000 Canadiens sont pass\u00e9s \u00e0 Mysa.",
+        "Le thermostat intelligent le mieux not\u00e9 au Canada pour le chauffage par plinthes.",
+        "Contr\u00f4lez le chauffage depuis votre t\u00e9l\u00e9phone avec un thermostat intelligent.",
+        "Jusqu\u2019\u00e0 25 % d\u2019\u00e9conomies d\u2019\u00e9nergie \u2014 appuy\u00e9es par de vrais avis clients."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-baseboard",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Contr\u00f4le climatiseur Mysa",
+        "Thermostat WiFi Climatiseur",
+        "T\u00e9l\u00e9commande AC Mysa",
+        "Contr\u00f4le WiFi pour climatiseur",
+        "Climatiseur pour toute pi\u00e8ce",
+        "Climatiseur intelligent \u00e9co",
+        "AC contr\u00f4l\u00e9 par t\u00e9l\u00e9phone",
+        "Thermostat smart climatiseur",
+        "Programme thermostat",
+        "Simplifiez-Vous La Vie",
+        "Disponible En 15 Min",
+        "Thermostat pour air climatis\u00e9",
+        "Best thermopompe",
+        "Climatiseur chaud froid",
+        "R\u00e9glage temp\u00e9rature facile"
+      ],
+      "descriptions": [
+        "Fiable partout au Canada \u2014 contr\u00f4le intelligent de climatiseur avec Mysa.",
+        "Pr\u00e9sent dans plus de 145,000 foyers.",
+        "G\u00e9rez votre climatiseur \u00e0 distance avec le thermostat WiFi intelligent de Mysa.",
+        "Contr\u00f4lez votre climatiseur \u00e0 distance avec un thermostat WiFi intelligent."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-ac-fr",
+      "path1": "ac"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Un AC intelligent avec Mysa",
+        "Contr\u00f4lez climatiseur Mysa",
+        "Restez confo, \u00e9conomisez",
+        "Contr\u00f4le smart mini-split",
+        "Climatiseur chaud froid",
+        "Temp\u00e9rature AC intelligente",
+        "Installation Facile",
+        "Programme thermostat",
+        "Thermostat WiFi climatiseur",
+        "Climatiseur pour toute pi\u00e8ce",
+        "Contr\u00f4le WiFi pour climatiseur",
+        "Climatiseur Intelligent \u00e9co",
+        "Contr\u00f4le climatiseur Mysa",
+        "Best thermopompe",
+        "R\u00e9glage temp\u00e9rature facile"
+      ],
+      "descriptions": [
+        "Thermostat le mieux cot\u00e9, livraison rapide et service \u00e0 la client\u00e8le exceptionnel.",
+        "Mysa : un contr\u00f4le intelligent et WiFi de votre climatiseur que vous allez adorer.",
+        "Contr\u00f4le intelligent de climatiseur pour plus de confort et moins de d\u00e9penses.",
+        "Contr\u00f4lez votre climatiseur via l\u2019application \u2014 parfait pour la maison ou le chalet."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-ac-fr",
+      "path1": "ac"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "IF",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Chauffage Sans Conduit",
+        "Chauffage Intelligent Mysa",
+        "Mysa Pour Plancher Chauffant",
+        "Livraison Rapide Support",
+        "Plancher Chauffant Electrique",
+        "Chauffage plancher Mysa",
+        "Contr\u00f4le facile plancher",
+        "Contr\u00f4lez chauffage via app",
+        "Thermostat moderne sol",
+        "Chauffage smart = \u00e9conomies",
+        "Thermostat Recommand\u00e9",
+        "Contr\u00f4le Plancher Chauffant",
+        "Contr\u00f4le Via Smartphone"
+      ],
+      "descriptions": [
+        "Contr\u00f4le intelligent moderne pour chauffage \u00e9lectrique au plancher.",
+        "Mysa pour planchers chauffants \u00e9lectriques",
+        "Contr\u00f4le Via Smartphone, Programmation Facile et Meilleure R\u00e9gulation de la Temp\u00e9rature",
+        "Contr\u00f4le facile par appli \u2014 confort et \u00e9conomies pour votre plancher chauffant."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor"
+    },
+    {
+      "campaign": "Search | CA  FR | Core I Generic | Non Brand I  BOFU I 2025",
+      "ad_group": "IF",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Pour Plancher Chauffant",
+        "Thermostat Recommand\u00e9",
+        "Fiable, Rapide, Approuv\u00e9",
+        "Chauffage Intelligent Mysa",
+        "Thermostat Mysa Plancher",
+        "Contr\u00f4le Plancher Chauffant",
+        "\u00c9conomies Avec Cauffage Fut\u00e9",
+        "Programmable Pour Plancher",
+        "Achetez aintenant",
+        "Simplifiez-Vous La Vie",
+        "Chauffage \u00c9lectrique",
+        "Infloor Chauffage Intelligent"
+      ],
+      "descriptions": [
+        "Le thermostat le mieux not\u00e9 \u2014 des centaines de clients satisfaits l\u2019approuvent.",
+        "Mysa offre confort et excellent service client.",
+        "Contr\u00f4lez votre plancher chauffant facilement gr\u00e2ce \u00e0 la programmation via l\u2019appli.",
+        "Contr\u00f4lez votre plancher chauffant \u00e0 distance avec le thermostat intelligent Mysa."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor"
+    },
+    {
+      "campaign": "S | QC | FR I Regional I HydroQ I BOFU I 2025",
+      "ad_group": "BOFU I BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Qu\u00e9bec : Mysa \u00e0 0 $ net",
+        "Payez 110 $, recevez 110 $",
+        "Chauffage \u00e0 0 $ au Qu\u00e9bec",
+        "Mysa gratuit au Qu\u00e9bec",
+        "Prime de 110 $ avec Hilo",
+        "Chauffage Qu\u00e9bec : 0 $ net",
+        "Hilo + Mysa = 0 $ chauffage",
+        "Obtenez-le maintenant",
+        "Plinthes Chauffantes",
+        "Facile \u00e0 Installer",
+        "Simplifiez-Vous La Vie",
+        "Achetez Maintenant",
+        "Thermostat Intelligent Mysa",
+        "Contr\u00f4le Thermopompe Hilo",
+        "Thermostat Hydro Quebec"
+      ],
+      "descriptions": [
+        "Payez 110 $ pour Mysa, recevez 110 $ via Hilo. Qu\u00e9bec seulement.",
+        "110 $ de rabais Mysa gr\u00e2ce aux r\u00e9compenses Hilo. Qu\u00e9bec.",
+        "Payez 110 $. Recevez 110 $. \u00c9conomies faciles au Qu\u00e9bec.",
+        "Thermostat intelligent \u00e0 110 $. Hilo rembourse 110 $ au Qu\u00e9bec."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-baseboard",
+      "path1": "mysa+hilo"
+    },
+    {
+      "campaign": "S | QC | FR I Regional I HydroQ I BOFU I 2025",
+      "ad_group": "BOFU I BBL",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Qu\u00e9bec : Mysa \u00e0 0 $ net",
+        "Thermostat Mysa \u00e0 70 $ au QC",
+        "Jusqu\u2019\u00e0 70 $ de rabais Hilo",
+        "Obtenez-le maintenant",
+        "Offre exclusive au Qu\u00e9bec",
+        "Bonus Qu\u00e9bec : rabais Mysa",
+        "Commandez mysa gratuit",
+        "Plinthes \u00c9lectriques",
+        "Thermostat Mysa Lite",
+        "Mysa Lite \u2013 Chauffage Smart",
+        "thermostat hilo avis",
+        "thermostat intelligent qu\u00e9bec",
+        "hilo \u00e9nergie",
+        "Hilo Hydro Quebec"
+      ],
+      "descriptions": [
+        "Payez 70 $ pour Mysa, recevez 70 $ via Hilo. Qu\u00e9bec seulement.",
+        "Achetez Mysa, liez \u00e0 Hilo et obtenez jusqu\u2019\u00e0 70 $/unit\u00e9. Qu\u00e9bec.",
+        "Thermostat \u00e0 70 $ + retour de 70 $ avec Hilo.",
+        "Mysa + Hilo = 70 $/unit\u00e9 en remise. Qu\u00e9bec. Offre limit\u00e9e."
+      ],
+      "final_url": "https://getmysa.com/fr/pages/thermostats/mysa-baseboard-lite",
+      "path1": "mysa+hilo",
+      "path2": "bb-lite"
+    },
+    {
+      "campaign": "Search | QC I Regional I HydroQ I BOFU I 2025",
+      "ad_group": "BOFU I BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Qu\u00e9bec: Mysa for $0 Net",
+        "Mysa: Pay $110, Get $110",
+        "Qu\u00e9bec Only: Free Mysa",
+        "Smart Heat for $0 in QC",
+        "Get Mysa Free in Qu\u00e9bec",
+        "$110 Bonus from Hilo",
+        "Qu\u00e9bec Heat Deal: $0 Net",
+        "Hilo + Mysa = Free Heat",
+        "Get Yours Now",
+        "Order your free thermostat",
+        "Rebates on Smart Thermostats",
+        "Best Thermostats for Baseboard",
+        "Hilo Rebates on Mysa",
+        "Mysa: Heat Smarter, Save More",
+        "Buy Thermostat for $0"
+      ],
+      "descriptions": [
+        "Pay $110 for Mysa, get $110 back via Hilo. Qu\u00e9bec residents only.",
+        "Qu\u00e9bec only: Buy Mysa, link to Hilo, get $110/unit bonus.",
+        "Smart thermostat for $110. Hilo rebates $110/unit in Qu\u00e9bec.",
+        "Qu\u00e9bec homes: Get your Mysa for $0 after Hilo cash back."
+      ],
+      "final_url": "https://getmysa.com/products/mysa-baseboard-ca",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "Search | QC I Regional I HydroQ I BOFU I 2025",
+      "ad_group": "BOFU I BBL",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Qu\u00e9bec Only: Mysa for $0",
+        "Your Mysa Is On Us \u2013 QC Only",
+        "Hydro Qu\u00e9bec Deal: Mysa $0 Net",
+        "Get Mysa Free in Qu\u00e9bec",
+        "Link Mysa to Hilo & Save",
+        "Hydro Qu\u00e9bec Bonus:Mysa Rebate",
+        "Qu\u00e9bec Exclusive Offer",
+        "Up to $70 Hilo Rebate",
+        "Qu\u00e9bec Rebates on Thermostats",
+        "Order Your Free Thermostat",
+        "Buy Smart Thermostats",
+        "Mysa - Best Smart Thermostat",
+        "Quebec Rebates on Thermostats",
+        "Order Your Mysa Today",
+        "Mysa - Earn Rebates Up to $70"
+      ],
+      "descriptions": [
+        "Buy Mysa, link to Hilo app & get up to $70/unit rebate. Qu\u00e9bec only.",
+        "Mysa + Hilo = $70 unit cash back in Qu\u00e9bec. Limited-time offer.",
+        "Save energy and money with Mysa, the most-loved smart thermostat.",
+        "While others pay full price, Qu\u00e9bec gets up to $70 off with Hilo."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "ad_group": "TOFU I Rebate",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Designed in Canada",
+        "Hilo by Hydro-Qu\u00e9bec \u2013 Mysa",
+        "Hilo Compatible Thermostats",
+        "Smart Thermostat, Smart Saving",
+        "Mysa Smart Thermostat",
+        "Hilo + Mysa = Smart Heat",
+        "Pair Mysa with Hilo",
+        "Hilo Rebates Inside",
+        "Mysa x Hilo = Easy Win",
+        "Built for Qu\u00e9bec Homes",
+        "Hilo Helps You Save",
+        "No More Frozen Pipes",
+        "Installs in Minutes",
+        "Heat, From Anywhere",
+        "Order Your Free Thermostat"
+      ],
+      "descriptions": [
+        "Mysa works seamlessly with Hydro\u2011Qu\u00e9bec\u2019s Hilo smart home program.",
+        "The only smart thermostat designed for Hilo\u2019s energy-saving challenges.",
+        "Instant Hilo rebates on Canadian-made smart thermostats from Mysa.",
+        "Pair instantly. Control electric heating through Hilo with Mysa."
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/hilo-by-hydro-quebec",
+      "path1": "mysa+hilo"
+    },
+    {
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "ad_group": "MOFU",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Built for Qu\u00e9bec Winters",
+        "Canadian-Made Smart Heat",
+        "Mysa: Hilo-Compatible Heat",
+        "Replace Old Thermostat",
+        "Smart Heat, Trusted in QC",
+        "Mysa = Hilo Approved",
+        "Designed for Qu\u00e9bec Homes",
+        "Order Your Free Thermostat",
+        "Hilo Compatible Thermostats",
+        "Hydro Qu\u00e9bec Smart Thermostat",
+        "Buy the Best Smart Thermostat",
+        "Mysa: The Trusted Thermostat",
+        "Thermostats Made in Canada",
+        "Earn Rewards with Hilo",
+        "Hydro Quebec Thermostat Rebate"
+      ],
+      "descriptions": [
+        "Instantly connect to Hydro\u2011Qu\u00e9bec\u2019s Hilo smart energy program.",
+        "Get Mysa's intelligent thermostat and earn up to $700 in challenge rewards.",
+        "Mysa: The Canadian-Made Smart Thermostat for Qu\u00e9bec Winters.",
+        "Mysa: The intelligent thermostat compatible with Hilo."
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/hilo",
+      "path1": "mysa+hilo"
+    },
+    {
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "ad_group": "TOFU I Non Branded/ Branded",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Join Hilo, Save on Heating",
+        "Control Heat, Get Rewards",
+        "Smart Thermostat, Smart Saving",
+        "Upgrade to Mysa & Save",
+        "Comfort Meets Efficiency",
+        "Optimize Your Energy Use",
+        "Stay Warm, Spend Less",
+        "Easy Enrollment with Hilo",
+        "Smart Heating Made Simple",
+        "Order Your Free Thermostat",
+        "Hilo by Hydro-Qu\u00e9bec \u2013 Mysa",
+        "Hilo Compatible Thermostats",
+        "Designed in Canada",
+        "Mysa Demand Response Promises",
+        "Easy install"
+      ],
+      "descriptions": [
+        "Participate in Hilo Challenges and receive annual rewards.",
+        "Enroll Mysa thermostats in Hilo and earn up to $700 in bonuses.",
+        "Easy install, smart control, and Hydro rewards included.",
+        "Control your smart thermostat from your phone and cut wasted energy automatically"
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/hilo-by-hydro-quebec",
+      "path1": "mysa+hilo"
+    },
+    {
+      "campaign": "Search | QC I Regional I HydroQ I TOFU + MOFU I 2025",
+      "ad_group": "TOFU I Smart Home",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa + Hydro Qu\u00e9bec Hilo",
+        "Qu\u00e9bec\u2019s App-Controlled Heat",
+        "Manage Heat with Your Phone",
+        "Hilo or Mysa? See the Matchup",
+        "Mysa vs. Hilo? Compare Now",
+        "Mysa = Hilo Compatible Heat",
+        "Home Automation Products",
+        "Designed for Hilo Homes",
+        "Hilo-Loved Thermostat",
+        "Order Your Free Thermostat",
+        "Mysa = 100% Hilo Ready",
+        "Get Yours Now",
+        "Easy Enrollment with Hilo",
+        "Hilo DR Program",
+        "Designed in Canada"
+      ],
+      "descriptions": [
+        "Mysa is made for Hydro\u2011Qu\u00e9bec customers using Hilo.",
+        "Pair Mysa with Hilo easily and unlock smart heating rewards.",
+        "Mysa is the best smart thermostat for Hydro-Qu\u00e9bec customers.",
+        "Qu\u00e9bec\u2019s top smart thermostat for Hilo participation."
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/hilo-by-hydro-quebec",
+      "path1": "mysa+hilo"
+    },
+    {
+      "campaign": "Search | QC FR I Regional I HydroQ  I MOFU I 2025",
+      "ad_group": "MOFU",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Obtenez Une Prime En Ligne",
+        "Hilo Mysa",
+        "Hilo par Hydro-Qu\u00e9bec",
+        "Commandez votre thermostat",
+        "Pour les hivers qu\u00e9b\u00e9cois",
+        "Id\u00e9al aussi pour les chalets",
+        "Sans micro. Sans surveillance.",
+        "Con\u00e7u pour le Qu\u00e9bec",
+        "Remplacez votre thermostat",
+        "Intelligent et canadien",
+        "Mysa = Approuv\u00e9 par Hilo",
+        "Thermostat intelligent gratuit",
+        "Consommation \u00e9lectrique",
+        "thermostat intelligent gratuit",
+        "Hilo Thermostat Chauffage"
+      ],
+      "descriptions": [
+        "Connectez-vous instantan\u00e9ment au programme Hilo d\u2019Hydro\u2011Qu\u00e9bec.",
+        "Utilisez Mysa avec Hilo et recevez jusqu\u2019\u00e0 700 $ en r\u00e9compenses.",
+        "Inscrivez Vos Thermostats Intelligents Mysa Admissibles \u00e0 Hilo par Hydro-Qu\u00e9bec",
+        "Obtenez Jusqu'\u00e0 1100 $ De Prime"
+      ],
+      "final_url": "https://getmysa.com/fr/pages/demand-response/hilo-by-hydro-quebec",
+      "path1": "mysa+hilo"
+    },
+    {
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "ad_group": "Thermostat Rewards (TOFU)",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Thermostat with App Control",
+        "Mysa Smart Thermostat",
+        "Mysa + Hydro Rewards",
+        "$100 BC Hydro Bill Credit",
+        "Save More with BC Hydro",
+        "BC Hydro Power Smart",
+        "PeakSaver Program",
+        "BC Hydro Programs in BC",
+        "Smart Thermostat Canada",
+        "Best Smart Thermostat",
+        "Rebates BC Hydro",
+        "Mysa For Electric Baseboards",
+        "Mysa Baseboard Lite",
+        "Offer only for BC",
+        "Easy Installation"
+      ],
+      "descriptions": [
+        "Claim $100 reward + $50 yearly credit with Mysa & BC Hydro.",
+        "BC Hydro rewards your energy-efficient upgrades.",
+        "Smart Thermostat for Electric Baseboard Heaters | Mysa",
+        "Best-in-Class Protection Included. Risk-Free Returns. Return Shipping Covered"
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/peak-saver-by-bc-hydro",
+      "path1": "BC-Hydro"
+    },
+    {
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "ad_group": "BC Hydro Rewards( MOFU)",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "BC Hydro Programs in BC",
+        "Easy Installation",
+        "Mysa Smart Thermostat",
+        "$100 BC Hydro Bill Credit",
+        "BC Hydro Rewards with Mysa",
+        "Claim BC Hydro Savings",
+        "Rewards for Smart Heating",
+        "BC Hydro Efficiency Deal",
+        "Smart Heat, Smart Rebates",
+        "Rewards That Pay You Back",
+        "Comfort + Hydro Savings",
+        "Save More Every Season",
+        "Offer only for BC",
+        "Buy Now"
+      ],
+      "descriptions": [
+        "Get $100 back on your next bill and $50 yearly credit.",
+        "Claim your $100 bill credit with Mysa.",
+        "BC Hydro Peak Saver pays you for smarter heating.",
+        "Easy install, smart control, and Hydro rewards included."
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/peak-saver-by-bc-hydro",
+      "path1": "bc hydro",
+      "path2": "peak saver"
+    },
+    {
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "ad_group": "Energy Savings (TOFU)",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Save on Heating Bills",
+        "Cut Energy Costs Easily",
+        "Smarter Heat, More Savings",
+        "Save Money, Stay Cozy",
+        "Heating That Pays You Back",
+        "Energy Efficient Comfort",
+        "Smart Heat, Less Waste",
+        "Reduce Heating Bills Now",
+        "Eco-Friendly Smart Heating",
+        "Offer only for BC",
+        "Buy Now",
+        "$100 BC Hydro Bill Credit",
+        "Rebates BC Hydro",
+        "Mysa Smart Thermostat",
+        "BC Hydro Programs in BC"
+      ],
+      "descriptions": [
+        "Mysa + BC Hydro save you money with rewards and credits.",
+        "Get $100 back on your next bill and $50 yearly credit.",
+        "Smart thermostats reduce costs and improve comfort.",
+        "Energy savings that reward you every heating season."
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/peak-saver-by-bc-hydro",
+      "path1": "BC-Hydro"
+    },
+    {
+      "campaign": "Search | BC I Regional I BCHydro I TOFU+ MOFU I 2025",
+      "ad_group": "Mysa + BCH ( MOFU)",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "BC Hydro Programs in BC",
+        "$100 BC Hydro Bill Credit",
+        "Mysa For Electric Baseboards",
+        "Mysa Smart Thermostat",
+        "Mysa + Hydro Rewards",
+        "Get $100 Back on Next Bill",
+        "$50 Credit Every Year",
+        "Mysa Smart Heat Control",
+        "Comfort + Cash Rewards",
+        "Mysa Baseboard Solution",
+        "Easy Install, Big Savings",
+        "Trusted by BC Customers",
+        "Smart Heat with Hydro",
+        "Offer only for BC",
+        "Buy Now"
+      ],
+      "descriptions": [
+        "Get $100 back on your next bill and $50 yearly credit.",
+        "Easy install, smart control, and Hydro rewardss included.",
+        "Comfort, control, and cash rewards\u2014Mysa delivers it all.",
+        "Save instantly and every year with smart thermostat rewards."
+      ],
+      "final_url": "https://getmysa.com/pages/demand-response/peak-saver-by-bc-hydro",
+      "path1": "bc hydro",
+      "path2": "peak saver"
+    },
+    {
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "ad_group": "US I BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smarter Heating, Smarter Living",
+        "Mysa Smart Thermostat",
+        "Save Energy. Stay Cozy.",
+        "Comfort in Your Control",
+        "Smarter Heat, Lower Bills"
+      ],
+      "descriptions": [
+        "Smarter comfort starts here \u2014 save money and stay cozy all winter.",
+        "Energy savings and comfort combined in one smart solution.",
+        "Control your heat, cut your bills, and live smarter.",
+        "Mysa Smart Thermostat for Baseboard Heaters: the smarter way to stay cozy and save."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard"
+    },
+    {
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "ad_group": "CA I BB2 Lite",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Control Heat. Save Money.",
+        "Smart Heat Made Easy",
+        "Save Energy. Stay Cozy.",
+        "Mysa Baseboard Lite",
+        "Smarter Comfort for Less"
+      ],
+      "descriptions": [
+        "The easy, affordable way to make your home more efficient.",
+        "Control your baseboard heating, save money, live smarter.",
+        "Stay cozy and cut costs with Mysa BB2 Lite.",
+        "Mysa BB2 Lite: the smarter way to save on heating."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite"
+    },
+    {
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "ad_group": "CA I BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smarter Heating, Smarter Living",
+        "Mysa Smart Thermostat",
+        "Save Energy. Stay Cozy.",
+        "Comfort in Your Control",
+        "Smarter Heat, Lower Bills"
+      ],
+      "descriptions": [
+        "Smarter comfort starts here \u2014 save money and stay cozy all winter.",
+        "Energy savings and comfort combined in one smart solution.",
+        "Control your heat, cut your bills, and live smarter.",
+        "Mysa Smart Thermostat for Baseboard Heaters: the smarter way to stay cozy and save."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard"
+    },
+    {
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "ad_group": "US I BB2 Lite",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Control Heat. Save Money.",
+        "Smart Heat Made Easy",
+        "Save Energy. Stay Cozy.",
+        "Mysa Baseboard Lite",
+        "Smarter Comfort for Less"
+      ],
+      "descriptions": [
+        "The easy, affordable way to make your home more efficient.",
+        "Control your baseboard heating, save money, live smarter.",
+        "Stay cozy and cut costs with Mysa BB2 Lite.",
+        "Mysa BB2 Lite: the smarter way to save on heating."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite"
+    },
+    {
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa: Smarter AC Comfort",
+        "Mysa WiFi AC Thermostat",
+        "Mini-Split Heat Pumps & AC",
+        "Best WiFi Heat Pump Controller",
+        "Control Your Home From Anywhere"
+      ],
+      "descriptions": [
+        "Smart control for your AC or heat pump. Beautiful design. Real energy savings.",
+        "Smart, app-based control for mini-split, portable, and window AC units.",
+        "Control your AC from anywhere with Mysa\u2019s smart WiFi thermostat.",
+        "Control Mysa through Your Favourite Smart Home Platforms and Home Assistants"
+      ],
+      "final_url": "https://getmysa.com/products/mysa-ac-ca"
+    },
+    {
+      "campaign": "YouTube I NA I Core I Generic I BOFU I 2025",
+      "ad_group": "BB2 Lite",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Control Heat. Save Money.",
+        "Smart Heat Made Easy",
+        "Save Energy. Stay Cozy.",
+        "Mysa Baseboard Lite",
+        "Smarter Comfort for Less"
+      ],
+      "descriptions": [
+        "The easy, affordable way to make your home more efficient.",
+        "Control your baseboard heating, save money, live smarter.",
+        "Stay cozy and cut costs with Mysa BB2 Lite.",
+        "Mysa BB2 Lite: the smarter way to save on heating."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "BBL",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "For Electric Baseboard Heaters",
+        "Mysa Smart Thermostats",
+        "Mysa Lite Thermostat",
+        "Smart Heat with Mysa Lite",
+        "Control Heat from Phone",
+        "Smart Home Heat Control",
+        "Baseboard Heat Smarter",
+        "Highly Recommended Thermostat",
+        "Ease of Use",
+        "Electric Heat Made Smart",
+        "Buy now",
+        "Easy to Install",
+        "Buy Thermostat",
+        "Mysa Smart W-Fi Thermostat",
+        "Mysa - Smart Thermostats"
+      ],
+      "descriptions": [
+        "Top-rated smart thermostat with hundreds of 5-star reviews",
+        "Smart heating made simple\u2014Canada\u2019s #1 for baseboard control.",
+        "Mysa Lite: the WiFi thermostat made for baseboard heaters.",
+        "Save energy & control heat anywhere with Mysa Lite."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "BBL",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Lite for Baseboards",
+        "Control Heat: Mysa Lite",
+        "WiFi Baseboard Lite",
+        "Smart Heat, Smart Price",
+        "Lite Baseboard Control",
+        "Save Energy, Stay Cozy",
+        "Smart Line Voltage Heat",
+        "WiFi Baseboard Thermostat",
+        "Immediate Energy Savings",
+        "Fast Shipping & Support",
+        "Mysa Smart Thermostat LITE",
+        "Designed in Canada",
+        "Easy install. Utility rebates",
+        "Remote access. Easy install",
+        "Utility rebates"
+      ],
+      "descriptions": [
+        "Mysa Lite: the WiFi thermostat made for baseboard heaters.",
+        "Smarter baseboard heating\u2014trusted by thousands across Canada.",
+        "Mysa awarded as fastest growing company.",
+        "Save energy and stay cozy with smart baseboard control."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard-lite",
+      "path1": "bb-lite"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "CA | CHVAC | Exact",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "{KeyWord:Smart Thermostat}",
+        "Smart Thermostat",
+        "Check System Compatibility",
+        "Shop Mysa Thermostats",
+        "Works With Most HVAC Systems",
+        "Smart Home Thermostat",
+        "24V Smart WiFi Thermostat",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Free C-Wire Adapter",
+        "WiFi Connection",
+        "Easy install. Utility rebates",
+        "Remote access. Easy install"
+      ],
+      "descriptions": [
+        "Get a smart thermostat with app control that works with most 24V HVAC systems. Shop Mysa!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with 95% of furnaces and heat pumps. Free C-wire adapter included. Easy install",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/products/smart-thermostat",
+      "path1": "smart",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart AC Control",
+        "Mysa WiFi AC Thermostat",
+        "Smart AC Remote Control",
+        "WiFi Control for AC",
+        "Best WiFi Heat Pump Controller",
+        "Energy-Saving AC Control",
+        "Control AC from Phone",
+        "Fast Shipping & Support",
+        "Remote access. Easy install",
+        "Easy install. Utility rebates",
+        "Mysa for Mini-Split Heat Pumps",
+        "Control Heat Pumps with Mysa",
+        "Mini-Split Heat PumpThermostat",
+        "Free Shipping On All Orders",
+        "Heat Pump AC Smart Remote"
+      ],
+      "descriptions": [
+        "Control your AC from anywhere with Mysa\u2019s smart WiFi thermostat.",
+        "Smart, app-based control for mini-split, portable, and window AC units.",
+        "Mysa Smart Thermostat for Ductless Mini-Split Heat Pumps",
+        "Heat Pumps Sense Temperature at the Unit - Mysa Senses It Where You Are"
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-ac",
+      "path1": "ac"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "AC",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Buy More, Save More Discounts",
+        "Mysa Smart Thermostat",
+        "Mysa for Mini-Split Heat Pumps",
+        "Heat Pump AC Smart Remote",
+        "Control Heat Pumps with Mysa",
+        "Smarter AC with Mysa",
+        "Control AC with Mysa",
+        "Stay Cool, Save Energy",
+        "Smart Mini-Split Control",
+        "App-Based AC Control",
+        "Smart AC Temp Control",
+        "Upgrade Your AC Control",
+        "Easy Setup",
+        "Buy Now",
+        "Best WiFi Heat Pump Controller"
+      ],
+      "descriptions": [
+        "Top-rated thermostat, fast delivery, and exceptional customer service.",
+        "Made for Canadians \u2014 a smart AC thermostat that saves energy.",
+        "Mysa Smart Thermostat: Control Your AC from Anywhere.",
+        "Smart AC control for more comfort and less cost."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-ac",
+      "path1": "ac"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa smart thermostat",
+        "Control heat with Mysa",
+        "Smart baseboard control",
+        "WiFi baseboard thermostat",
+        "Shop Mysa for baseboards Now",
+        "Highly recommended thermostat",
+        "Up to 25% energy savings",
+        "Electric heat made smart",
+        "Programmable thermostat",
+        "Easy to install",
+        "Buy now",
+        "Smart thermostat for baseboard",
+        "Designed in Canada",
+        "Easy install. Utility rebates",
+        "Remote access. Easy install"
+      ],
+      "descriptions": [
+        "Why 20,000+ Canadians switched to Mysa.",
+        "Canada's best rated smart thermostat for baseboard heating.",
+        "If you have the old dial thermostats\u2026 Buy these now.",
+        "Control heating from your phone with a smart thermostat."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "BB2",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa For Electric Baseboard",
+        "Baseboard Smart Thermostat",
+        "Electric Baseboard Thermostats",
+        "Mysa smart thermostat",
+        "Mysa for Baseboard Heat",
+        "Smarter Heat with Mysa",
+        "Smart Line Voltage Heat",
+        "Excellent Customer Support",
+        "Control Heat from Phone",
+        "App-Controlled Heating",
+        "Smart Electric Thermostat",
+        "Baseboard Heat, Smarter",
+        "Sleek Design",
+        "11,000 5-Star Reviews",
+        "Buy Now"
+      ],
+      "descriptions": [
+        "Upgrade to a WiFi baseboard thermostat & save energy.",
+        "Up to 25% energy savings\u2014backed by real customer reviews.",
+        "Top-rated smart thermostat for electric baseboards in Canada.",
+        "Cut heating costs with Mysa\u2019s smart baseboard heater thermostat."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-baseboard",
+      "path1": "bb2"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "IF",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa In-Floor Thermostat",
+        "Control In-Floor Heat Mysa",
+        "Energy Smart Floor Heat",
+        "Modern Thermostat for Floors",
+        "Save Money with Smart Heat",
+        "Easy In-Floor Heat Control",
+        "Zero Set Up Stress",
+        "Fast Shipping & Support",
+        "Designed in Canada",
+        "Remote access. Easy install",
+        "Line Voltage Smart Thermostat",
+        "Best Reviewed Thermostat",
+        "Mysa For Electric In-Floor",
+        "View Prices, Deals And Offers",
+        "Mysa Smart Thermostat"
+      ],
+      "descriptions": [
+        "Mysa offers energy savings guarantee.",
+        "Modern smart control for electric in-floor heating.",
+        "Easy app control for in-floor heat \u2014 comfort meets savings.",
+        "Save energy & stay cozy with Mysa smart in-floor heating control."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "IF",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Mysa Smart Floor Heating",
+        "Smart Heat with Mysa",
+        "Energy Smart Floor Heat",
+        "Save Energy with Smart Heat",
+        "Control Floor Heat from App",
+        "Programmable Floor Thermostat",
+        "Highly Recommended Thermostat",
+        "Line Voltage Smart Thermostat",
+        "Fast Shipping & Support",
+        "Reliable, Fast, and Trusted",
+        "Smart Thermostat for Floors",
+        "Best Reviewed Thermostat",
+        "Programmed Floor Thermostat",
+        "Reliable Mysa Thermostats",
+        "Install Mysa for Comfort"
+      ],
+      "descriptions": [
+        "The best-reviewed thermostat\u2014hundreds of happy customers agree.",
+        "Mysa delivers comfort and great customer service.",
+        "Mysa: The Most Advanced Smart Thermostat for Electric In-Floor Heating.",
+        "Control your in-floor heating from anywhere with Mysa\u2019s smart thermostat."
+      ],
+      "final_url": "https://getmysa.com/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "CA | BB | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smart Baseboard Thermostat",
+        "Baseboard Thermostat | Mysa",
+        "Shop Mysa Thermostats",
+        "Check Heater Compatibility",
+        "{KeyWord:Smart Thermostat}",
+        "Mysa: Easier Than You Think",
+        "Works With 240V Systems",
+        "WiFi Baseboard Thermostat",
+        "Line Voltage Thermostat",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Save Up to 26% on Heat"
+      ],
+      "descriptions": [
+        "Get a smart thermostat that works with 240V baseboard heaters. Save up to 26%. Shop Mysa!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with most line voltage systems. Built-in energy monitoring. 15-min install.",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/en-us/products/mysa-baseboard",
+      "path1": "baseboard",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "CA | Mini-Split | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smart Mini Split Control",
+        "Mini Split | Mysa",
+        "Shop Mini Split Controllers",
+        "Check System Compatibility",
+        "{KeyWord:Smart Controller}",
+        "Mysa: Easier Than You Think",
+        "Works With Most Brands",
+        "WiFi Ductless Controller",
+        "Smart Ductless Thermostat",
+        "Mysa for Mini-Splits",
+        "Universal IR Controller",
+        "Get Started For Free",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "No Wiring Required"
+      ],
+      "descriptions": [
+        "Add smart control to your mini-split. Works with most ductless brands. No wiring needed!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa uses IR to control your ductless system. Climate+ maintains your exact temperature.",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/en-us/pages/thermostats/mysa-ac",
+      "path1": "mini-split",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "CA | IF | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "Smart Floor Thermostat",
+        "Floor Heating | Mysa",
+        "Shop Mysa Thermostats",
+        "Check System Compatibility",
+        "{KeyWord:Smart Thermostat}",
+        "Mysa: Easier Than You Think",
+        "Works With Your Floor Sensor",
+        "Smart Floor Heat Thermostat",
+        "WiFi Radiant Floor Control",
+        "Mysa for In-Floor Heat",
+        "Get Started For Free",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Built-In GFCI Protection"
+      ],
+      "descriptions": [
+        "Get a smart thermostat that works with electric in-floor heating. Built-in GFCI. Shop Mysa",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with your existing floor sensor. Floor temp limits protect your flooring.",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/en-us/pages/thermostats/mysa-in-floor",
+      "path1": "in-floor",
+      "path2": "thermostat"
+    },
+    {
+      "campaign": "S | Generic | US | All Products | EN",
+      "ad_group": "CA | CHVAC | Phrase",
+      "action": "Edit",
+      "status": "Enabled",
+      "headlines": [
+        "{KeyWord:Smart Thermostat}",
+        "Check System Compatibility",
+        "Smart Thermostat",
+        "Shop Mysa Thermostats",
+        "24V Smart WiFi Thermostat",
+        "Designed in Canada",
+        "5-Year Warranty Included",
+        "Free C-Wire Adapter"
+      ],
+      "descriptions": [
+        "Get a smart thermostat with app control that works with most 24V HVAC systems. Shop Mysa!",
+        "Designed for homeowners who want control and comfort without complex tech. 5-year warranty",
+        "Mysa works with 95% of furnaces and heat pumps. Free C-wire adapter included. Easy install",
+        "Check compatibility in seconds. Smart scheduling, app control, and voice assistant support"
+      ],
+      "final_url": "https://getmysa.com/en-us/pages/thermostats/mysa-thermostat",
+      "path1": "smart",
+      "path2": "thermostat"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+Row Type,Action,Keyword status,Level,Campaign ID,Campaign,Ad group ID,Ad group,Keyword ID,Negative keyword,Type
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,gas furnace,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,oil furnace,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,central heating,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,central air,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,hvac system,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,boiler,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,radiator,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,hydronic,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,water heater,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,24v thermostat,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,24 volt,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,c wire,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,c-wire,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,low voltage,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,nest,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,nest thermostat,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,ecobee,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,honeywell,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,emerson,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,sensi,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,repair,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,fix,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,troubleshoot,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,not working,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,broken,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,jobs,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,careers,Exact match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,hiring,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,how does,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,what is,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,wikipedia,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,free,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,cheap,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,used,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,refurbished,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,commercial,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,industrial,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,warehouse,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,wholesale,Phrase match
+Negative keyword,Add,Enabled,Campaign,,S | Generic | CA | All Products | EN,,,,wiring diagram,Phrase match

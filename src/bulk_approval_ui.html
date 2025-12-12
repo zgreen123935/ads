@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Ads Bulk Edit Approval</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: #1a73e8;
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #1a73e8;
+        }
+
+        .btn-primary:hover {
+            background: #e8f0fe;
+        }
+
+        .btn-success {
+            background: #34a853;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #2d8f47;
+        }
+
+        .btn-danger {
+            background: #ea4335;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #d33426;
+        }
+
+        .btn-secondary {
+            background: #5f6368;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #4a4e51;
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .stats-bar {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .stat {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .stat-label {
+            color: #5f6368;
+            font-size: 14px;
+        }
+
+        .stat-value {
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .stat-value.pending { color: #f9ab00; }
+        .stat-value.approved { color: #34a853; }
+        .stat-value.rejected { color: #ea4335; }
+
+        .filter-bar {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 8px 16px;
+            border: 1px solid #dadce0;
+            background: white;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover {
+            background: #f1f3f4;
+        }
+
+        .filter-btn.active {
+            background: #e8f0fe;
+            border-color: #1a73e8;
+            color: #1a73e8;
+        }
+
+        .upload-zone {
+            border: 2px dashed #dadce0;
+            border-radius: 8px;
+            padding: 60px 20px;
+            text-align: center;
+            background: white;
+            margin-bottom: 20px;
+            transition: all 0.2s;
+        }
+
+        .upload-zone:hover, .upload-zone.dragover {
+            border-color: #1a73e8;
+            background: #e8f0fe;
+        }
+
+        .upload-zone input {
+            display: none;
+        }
+
+        .upload-zone label {
+            cursor: pointer;
+        }
+
+        .upload-icon {
+            font-size: 48px;
+            color: #5f6368;
+            margin-bottom: 10px;
+        }
+
+        .card-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: all 0.2s;
+        }
+
+        .card.approved {
+            border-left: 4px solid #34a853;
+        }
+
+        .card.rejected {
+            border-left: 4px solid #ea4335;
+            opacity: 0.7;
+        }
+
+        .card.pending {
+            border-left: 4px solid #f9ab00;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background: #fafafa;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .card-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card-type {
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+
+        .card-type.campaign { background: #e8f0fe; color: #1a73e8; }
+        .card-type.ad-group { background: #fef7e0; color: #f9ab00; }
+        .card-type.rsa { background: #e6f4ea; color: #34a853; }
+        .card-type.rda { background: #fce8e6; color: #ea4335; }
+        .card-type.negative-keyword { background: #f3e8fd; color: #a142f4; }
+
+        .card-name {
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .diff-section {
+            margin-bottom: 15px;
+        }
+
+        .diff-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .diff-label {
+            font-size: 12px;
+            color: #5f6368;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .diff-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .diff-box {
+            padding: 12px;
+            border-radius: 4px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 13px;
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        .diff-box.old {
+            background: #fce8e6;
+            border: 1px solid #f5c6cb;
+        }
+
+        .diff-box.new {
+            background: #e6f4ea;
+            border: 1px solid #c3e6cb;
+        }
+
+        .diff-box.add-only {
+            background: #e6f4ea;
+            border: 1px solid #c3e6cb;
+            grid-column: span 2;
+        }
+
+        .validation-warnings {
+            margin-top: 15px;
+            padding: 12px;
+            background: #fff8e1;
+            border: 1px solid #ffecb3;
+            border-radius: 4px;
+        }
+
+        .validation-warnings h4 {
+            color: #f57c00;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .validation-warnings ul {
+            margin-left: 20px;
+            font-size: 13px;
+            color: #5f6368;
+        }
+
+        .headlines-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 8px;
+        }
+
+        .headline-item {
+            padding: 8px 12px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            font-size: 13px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .headline-item.over-limit {
+            background: #fce8e6;
+            border-color: #ea4335;
+        }
+
+        .char-count {
+            font-size: 11px;
+            color: #5f6368;
+            float: right;
+        }
+
+        .char-count.over {
+            color: #ea4335;
+            font-weight: bold;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #5f6368;
+        }
+
+        .empty-state h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .bulk-actions {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .progress-bar {
+            height: 4px;
+            background: #e0e0e0;
+            border-radius: 2px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background: #34a853;
+            transition: width 0.3s;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 20px;
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            margin-top: 20px;
+        }
+
+        .search-box {
+            padding: 10px 15px;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 300px;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: #1a73e8;
+        }
+
+        @media (max-width: 768px) {
+            .diff-content {
+                grid-template-columns: 1fr;
+            }
+
+            .header-actions {
+                flex-wrap: wrap;
+            }
+
+            .stats-bar {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Google Ads Bulk Edit Approval</h1>
+            <div class="header-actions">
+                <input type="text" class="search-box" placeholder="Search changes..." id="searchBox">
+                <button class="btn btn-primary" onclick="exportApproved()">Export Approved</button>
+            </div>
+        </header>
+
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-label">Total:</span>
+                <span class="stat-value" id="totalCount">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Pending:</span>
+                <span class="stat-value pending" id="pendingCount">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Approved:</span>
+                <span class="stat-value approved" id="approvedCount">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Rejected:</span>
+                <span class="stat-value rejected" id="rejectedCount">0</span>
+            </div>
+            <div style="flex-grow: 1;"></div>
+            <div class="stat">
+                <span class="stat-label">Progress:</span>
+                <span class="stat-value" id="progressPercent">0%</span>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="approved">Approved</button>
+            <button class="filter-btn" data-filter="rejected">Rejected</button>
+            <span style="border-left: 1px solid #dadce0; margin: 0 10px;"></span>
+            <button class="filter-btn" data-filter="campaign">Campaigns</button>
+            <button class="filter-btn" data-filter="ad-group">Ad Groups</button>
+            <button class="filter-btn" data-filter="rsa">RSAs</button>
+            <button class="filter-btn" data-filter="rda">RDAs</button>
+            <button class="filter-btn" data-filter="negative-keyword">Negative KWs</button>
+        </div>
+
+        <div class="bulk-actions">
+            <button class="btn btn-success" onclick="approveAll()">Approve All Visible</button>
+            <button class="btn btn-danger" onclick="rejectAll()">Reject All Visible</button>
+            <button class="btn btn-secondary" onclick="resetAll()">Reset All</button>
+        </div>
+
+        <div id="uploadZone" class="upload-zone">
+            <div class="upload-icon">📁</div>
+            <p><strong>Drop your JSON instructions file here</strong></p>
+            <p style="color: #5f6368; margin-top: 5px;">or click to browse</p>
+            <input type="file" id="fileInput" accept=".json">
+            <label for="fileInput" style="display: block; margin-top: 15px;">
+                <span class="btn btn-primary">Choose File</span>
+            </label>
+        </div>
+
+        <div id="cardList" class="card-list">
+            <!-- Cards will be inserted here -->
+        </div>
+
+        <div id="emptyState" class="empty-state" style="display: none;">
+            <h2>No changes to review</h2>
+            <p>Upload a JSON instructions file to get started</p>
+        </div>
+    </div>
+
+    <!-- Export Modal -->
+    <div id="exportModal" class="modal">
+        <div class="modal-content">
+            <h2>Export Approved Changes</h2>
+            <p>You have <strong id="exportCount">0</strong> approved changes ready to export.</p>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+                <button class="btn btn-success" onclick="downloadExport()">Download JSON</button>
+                <button class="btn btn-primary" onclick="downloadCSVs()">Download CSVs</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // State management
+        let allChanges = [];
+        let currentFilter = 'all';
+        let searchTerm = '';
+
+        // Character limits for validation display
+        const LIMITS = {
+            RSA_HEADLINE: 30,
+            RSA_DESCRIPTION: 90,
+            RDA_HEADLINE: 30,
+            RDA_LONG_HEADLINE: 90,
+            RDA_DESCRIPTION: 90,
+            PATH: 15,
+            CAMPAIGN_NAME: 128,
+            AD_GROUP_NAME: 255,
+            NEGATIVE_KEYWORD: 80
+        };
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            setupDragAndDrop();
+            setupFilters();
+            setupSearch();
+        });
+
+        function setupDragAndDrop() {
+            const zone = document.getElementById('uploadZone');
+            const input = document.getElementById('fileInput');
+
+            zone.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                zone.classList.add('dragover');
+            });
+
+            zone.addEventListener('dragleave', () => {
+                zone.classList.remove('dragover');
+            });
+
+            zone.addEventListener('drop', (e) => {
+                e.preventDefault();
+                zone.classList.remove('dragover');
+                const file = e.dataTransfer.files[0];
+                if (file) handleFile(file);
+            });
+
+            input.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (file) handleFile(file);
+            });
+        }
+
+        function setupFilters() {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    currentFilter = btn.dataset.filter;
+                    renderCards();
+                });
+            });
+        }
+
+        function setupSearch() {
+            document.getElementById('searchBox').addEventListener('input', (e) => {
+                searchTerm = e.target.value.toLowerCase();
+                renderCards();
+            });
+        }
+
+        function handleFile(file) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    const data = JSON.parse(e.target.result);
+                    processInstructions(data);
+                } catch (err) {
+                    alert('Invalid JSON file: ' + err.message);
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function processInstructions(data) {
+            allChanges = [];
+            let id = 0;
+
+            // Process campaigns
+            (data.campaigns || []).forEach(item => {
+                allChanges.push({
+                    id: id++,
+                    type: 'campaign',
+                    typeName: 'Campaign',
+                    name: item.name,
+                    action: item.action || 'Add',
+                    status: 'pending',
+                    data: item,
+                    validation: validateCampaign(item)
+                });
+            });
+
+            // Process ad groups
+            (data.ad_groups || []).forEach(item => {
+                allChanges.push({
+                    id: id++,
+                    type: 'ad-group',
+                    typeName: 'Ad Group',
+                    name: `${item.campaign} / ${item.name}`,
+                    action: item.action || 'Add',
+                    status: 'pending',
+                    data: item,
+                    validation: validateAdGroup(item)
+                });
+            });
+
+            // Process RSAs
+            (data.responsive_search_ads || []).forEach(item => {
+                allChanges.push({
+                    id: id++,
+                    type: 'rsa',
+                    typeName: 'RSA',
+                    name: `${item.campaign} / ${item.ad_group}`,
+                    action: item.action || 'Add',
+                    status: 'pending',
+                    data: item,
+                    validation: validateRSA(item)
+                });
+            });
+
+            // Process RDAs
+            (data.responsive_display_ads || []).forEach(item => {
+                allChanges.push({
+                    id: id++,
+                    type: 'rda',
+                    typeName: 'RDA',
+                    name: `${item.campaign} / ${item.ad_group}`,
+                    action: item.action || 'Add',
+                    status: 'pending',
+                    data: item,
+                    validation: validateRDA(item)
+                });
+            });
+
+            // Process negative keywords
+            (data.negative_keywords || []).forEach(item => {
+                allChanges.push({
+                    id: id++,
+                    type: 'negative-keyword',
+                    typeName: 'Negative KW',
+                    name: `${item.campaign} / ${item.ad_group} / ${item.keyword}`,
+                    action: item.action || 'Add',
+                    status: 'pending',
+                    data: item,
+                    validation: validateNegativeKeyword(item)
+                });
+            });
+
+            document.getElementById('uploadZone').style.display = 'none';
+            renderCards();
+            updateStats();
+        }
+
+        // Validation functions
+        function validateCampaign(item) {
+            const warnings = [];
+            if (item.name && item.name.length > LIMITS.CAMPAIGN_NAME) {
+                warnings.push(`Campaign name exceeds ${LIMITS.CAMPAIGN_NAME} characters`);
+            }
+            if (item.budget && parseFloat(item.budget) <= 0) {
+                warnings.push('Budget must be greater than 0');
+            }
+            return warnings;
+        }
+
+        function validateAdGroup(item) {
+            const warnings = [];
+            if (item.name && item.name.length > LIMITS.AD_GROUP_NAME) {
+                warnings.push(`Ad group name exceeds ${LIMITS.AD_GROUP_NAME} characters`);
+            }
+            return warnings;
+        }
+
+        function validateRSA(item) {
+            const warnings = [];
+            const headlines = item.headlines || [];
+            const descriptions = item.descriptions || [];
+
+            if (headlines.length < 3) {
+                warnings.push(`Minimum 3 headlines required (found ${headlines.length})`);
+            }
+            if (descriptions.length < 2) {
+                warnings.push(`Minimum 2 descriptions required (found ${descriptions.length})`);
+            }
+
+            headlines.forEach((h, i) => {
+                if (h.length > LIMITS.RSA_HEADLINE) {
+                    warnings.push(`Headline ${i+1} exceeds ${LIMITS.RSA_HEADLINE} chars (${h.length})`);
+                }
+            });
+
+            descriptions.forEach((d, i) => {
+                if (d.length > LIMITS.RSA_DESCRIPTION) {
+                    warnings.push(`Description ${i+1} exceeds ${LIMITS.RSA_DESCRIPTION} chars (${d.length})`);
+                }
+            });
+
+            if (item.path1 && item.path1.length > LIMITS.PATH) {
+                warnings.push(`Path 1 exceeds ${LIMITS.PATH} characters`);
+            }
+            if (item.path2 && item.path2.length > LIMITS.PATH) {
+                warnings.push(`Path 2 exceeds ${LIMITS.PATH} characters`);
+            }
+
+            return warnings;
+        }
+
+        function validateRDA(item) {
+            const warnings = [];
+            const headlines = item.headlines || [];
+            const descriptions = item.descriptions || [];
+
+            if (headlines.length < 1) {
+                warnings.push('At least 1 headline required');
+            }
+            if (!item.long_headline) {
+                warnings.push('Long headline is required');
+            }
+            if (descriptions.length < 1) {
+                warnings.push('At least 1 description required');
+            }
+
+            headlines.forEach((h, i) => {
+                if (h.length > LIMITS.RDA_HEADLINE) {
+                    warnings.push(`Headline ${i+1} exceeds ${LIMITS.RDA_HEADLINE} chars`);
+                }
+            });
+
+            if (item.long_headline && item.long_headline.length > LIMITS.RDA_LONG_HEADLINE) {
+                warnings.push(`Long headline exceeds ${LIMITS.RDA_LONG_HEADLINE} chars`);
+            }
+
+            return warnings;
+        }
+
+        function validateNegativeKeyword(item) {
+            const warnings = [];
+            if (item.keyword && item.keyword.length > LIMITS.NEGATIVE_KEYWORD) {
+                warnings.push(`Keyword exceeds ${LIMITS.NEGATIVE_KEYWORD} characters`);
+            }
+            return warnings;
+        }
+
+        function renderCards() {
+            const container = document.getElementById('cardList');
+            const emptyState = document.getElementById('emptyState');
+
+            const filtered = allChanges.filter(change => {
+                // Status/type filter
+                if (currentFilter !== 'all') {
+                    if (['pending', 'approved', 'rejected'].includes(currentFilter)) {
+                        if (change.status !== currentFilter) return false;
+                    } else if (change.type !== currentFilter) {
+                        return false;
+                    }
+                }
+
+                // Search filter
+                if (searchTerm) {
+                    const searchStr = JSON.stringify(change.data).toLowerCase();
+                    if (!searchStr.includes(searchTerm)) return false;
+                }
+
+                return true;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                emptyState.style.display = 'block';
+                return;
+            }
+
+            emptyState.style.display = 'none';
+            container.innerHTML = filtered.map(change => renderCard(change)).join('');
+        }
+
+        function renderCard(change) {
+            const validationHtml = change.validation.length > 0 ? `
+                <div class="validation-warnings">
+                    <h4>⚠️ Validation Warnings</h4>
+                    <ul>
+                        ${change.validation.map(w => `<li>${w}</li>`).join('')}
+                    </ul>
+                </div>
+            ` : '';
+
+            return `
+                <div class="card ${change.status}" data-id="${change.id}">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <span class="card-type ${change.type}">${change.typeName}</span>
+                            <span class="card-name">${escapeHtml(change.name)}</span>
+                            <span style="color: #5f6368; font-size: 13px;">(${change.action})</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn btn-success" onclick="approve(${change.id})" ${change.status === 'approved' ? 'disabled' : ''}>
+                                ✓ Approve
+                            </button>
+                            <button class="btn btn-danger" onclick="reject(${change.id})" ${change.status === 'rejected' ? 'disabled' : ''}>
+                                ✕ Reject
+                            </button>
+                            <button class="btn btn-secondary" onclick="reset(${change.id})" ${change.status === 'pending' ? 'disabled' : ''}>
+                                Reset
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        ${renderDiff(change)}
+                        ${validationHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderDiff(change) {
+            const data = change.data;
+
+            switch (change.type) {
+                case 'campaign':
+                    return renderCampaignDiff(data);
+                case 'ad-group':
+                    return renderAdGroupDiff(data);
+                case 'rsa':
+                    return renderRSADiff(data);
+                case 'rda':
+                    return renderRDADiff(data);
+                case 'negative-keyword':
+                    return renderNegativeKeywordDiff(data);
+                default:
+                    return `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+            }
+        }
+
+        function renderCampaignDiff(data) {
+            return `
+                <div class="diff-section">
+                    <div class="diff-label">Campaign Details</div>
+                    <div class="diff-box add-only">
+                        <strong>Name:</strong> ${escapeHtml(data.name)}
+                        <br><strong>Type:</strong> ${data.campaign_type || 'Search'}
+                        <br><strong>Status:</strong> ${data.status || 'Enabled'}
+                        ${data.budget ? `<br><strong>Budget:</strong> $${data.budget}` : ''}
+                        ${data.bid_strategy_type ? `<br><strong>Bid Strategy:</strong> ${data.bid_strategy_type}` : ''}
+                        ${data.location ? `<br><strong>Location:</strong> ${data.location}` : ''}
+                        ${data.language ? `<br><strong>Language:</strong> ${data.language}` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderAdGroupDiff(data) {
+            return `
+                <div class="diff-section">
+                    <div class="diff-label">Ad Group Details</div>
+                    <div class="diff-box add-only">
+                        <strong>Campaign:</strong> ${escapeHtml(data.campaign)}
+                        <br><strong>Name:</strong> ${escapeHtml(data.name)}
+                        <br><strong>Type:</strong> ${data.ad_group_type || 'Standard'}
+                        <br><strong>Status:</strong> ${data.status || 'Enabled'}
+                        ${data.default_max_cpc ? `<br><strong>Max CPC:</strong> $${data.default_max_cpc}` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderRSADiff(data) {
+            const headlines = data.headlines || [];
+            const descriptions = data.descriptions || [];
+
+            return `
+                <div class="diff-section">
+                    <div class="diff-label">Headlines (${headlines.length}/15)</div>
+                    <div class="headlines-grid">
+                        ${headlines.map((h, i) => `
+                            <div class="headline-item ${h.length > LIMITS.RSA_HEADLINE ? 'over-limit' : ''}">
+                                ${escapeHtml(h)}
+                                <span class="char-count ${h.length > LIMITS.RSA_HEADLINE ? 'over' : ''}">${h.length}/${LIMITS.RSA_HEADLINE}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+                <div class="diff-section">
+                    <div class="diff-label">Descriptions (${descriptions.length}/4)</div>
+                    ${descriptions.map((d, i) => `
+                        <div class="headline-item ${d.length > LIMITS.RSA_DESCRIPTION ? 'over-limit' : ''}" style="margin-bottom: 8px;">
+                            ${escapeHtml(d)}
+                            <span class="char-count ${d.length > LIMITS.RSA_DESCRIPTION ? 'over' : ''}">${d.length}/${LIMITS.RSA_DESCRIPTION}</span>
+                        </div>
+                    `).join('')}
+                </div>
+                <div class="diff-section">
+                    <div class="diff-label">URL & Paths</div>
+                    <div class="diff-box add-only">
+                        <strong>Final URL:</strong> ${escapeHtml(data.final_url || '')}
+                        ${data.path1 ? `<br><strong>Path 1:</strong> ${escapeHtml(data.path1)}` : ''}
+                        ${data.path2 ? `<br><strong>Path 2:</strong> ${escapeHtml(data.path2)}` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderRDADiff(data) {
+            const headlines = data.headlines || [];
+            const descriptions = data.descriptions || [];
+
+            return `
+                <div class="diff-section">
+                    <div class="diff-label">Headlines (${headlines.length}/5)</div>
+                    <div class="headlines-grid">
+                        ${headlines.map((h, i) => `
+                            <div class="headline-item ${h.length > LIMITS.RDA_HEADLINE ? 'over-limit' : ''}">
+                                ${escapeHtml(h)}
+                                <span class="char-count ${h.length > LIMITS.RDA_HEADLINE ? 'over' : ''}">${h.length}/${LIMITS.RDA_HEADLINE}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+                <div class="diff-section">
+                    <div class="diff-label">Long Headline</div>
+                    <div class="headline-item ${(data.long_headline || '').length > LIMITS.RDA_LONG_HEADLINE ? 'over-limit' : ''}">
+                        ${escapeHtml(data.long_headline || '')}
+                        <span class="char-count ${(data.long_headline || '').length > LIMITS.RDA_LONG_HEADLINE ? 'over' : ''}">${(data.long_headline || '').length}/${LIMITS.RDA_LONG_HEADLINE}</span>
+                    </div>
+                </div>
+                <div class="diff-section">
+                    <div class="diff-label">Descriptions (${descriptions.length}/5)</div>
+                    ${descriptions.map((d, i) => `
+                        <div class="headline-item ${d.length > LIMITS.RDA_DESCRIPTION ? 'over-limit' : ''}" style="margin-bottom: 8px;">
+                            ${escapeHtml(d)}
+                            <span class="char-count ${d.length > LIMITS.RDA_DESCRIPTION ? 'over' : ''}">${d.length}/${LIMITS.RDA_DESCRIPTION}</span>
+                        </div>
+                    `).join('')}
+                </div>
+                <div class="diff-section">
+                    <div class="diff-label">Business & URL</div>
+                    <div class="diff-box add-only">
+                        <strong>Business Name:</strong> ${escapeHtml(data.business_name || '')}
+                        <br><strong>Final URL:</strong> ${escapeHtml(data.final_url || '')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderNegativeKeywordDiff(data) {
+            return `
+                <div class="diff-section">
+                    <div class="diff-label">Negative Keyword Details</div>
+                    <div class="diff-box add-only">
+                        <strong>Campaign:</strong> ${escapeHtml(data.campaign)}
+                        <br><strong>Ad Group:</strong> ${escapeHtml(data.ad_group)}
+                        <br><strong>Keyword:</strong> ${escapeHtml(data.keyword)}
+                        <br><strong>Match Type:</strong> ${data.match_type || 'Exact match'}
+                        <br><strong>Level:</strong> ${data.level || 'Ad group'}
+                    </div>
+                </div>
+            `;
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str.toString()
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        // Actions
+        function approve(id) {
+            const change = allChanges.find(c => c.id === id);
+            if (change) {
+                change.status = 'approved';
+                renderCards();
+                updateStats();
+            }
+        }
+
+        function reject(id) {
+            const change = allChanges.find(c => c.id === id);
+            if (change) {
+                change.status = 'rejected';
+                renderCards();
+                updateStats();
+            }
+        }
+
+        function reset(id) {
+            const change = allChanges.find(c => c.id === id);
+            if (change) {
+                change.status = 'pending';
+                renderCards();
+                updateStats();
+            }
+        }
+
+        function approveAll() {
+            getVisibleChanges().forEach(c => c.status = 'approved');
+            renderCards();
+            updateStats();
+        }
+
+        function rejectAll() {
+            getVisibleChanges().forEach(c => c.status = 'rejected');
+            renderCards();
+            updateStats();
+        }
+
+        function resetAll() {
+            allChanges.forEach(c => c.status = 'pending');
+            renderCards();
+            updateStats();
+        }
+
+        function getVisibleChanges() {
+            return allChanges.filter(change => {
+                if (currentFilter !== 'all') {
+                    if (['pending', 'approved', 'rejected'].includes(currentFilter)) {
+                        if (change.status !== currentFilter) return false;
+                    } else if (change.type !== currentFilter) {
+                        return false;
+                    }
+                }
+                if (searchTerm) {
+                    const searchStr = JSON.stringify(change.data).toLowerCase();
+                    if (!searchStr.includes(searchTerm)) return false;
+                }
+                return true;
+            });
+        }
+
+        function updateStats() {
+            const total = allChanges.length;
+            const pending = allChanges.filter(c => c.status === 'pending').length;
+            const approved = allChanges.filter(c => c.status === 'approved').length;
+            const rejected = allChanges.filter(c => c.status === 'rejected').length;
+            const reviewed = approved + rejected;
+            const progress = total > 0 ? Math.round((reviewed / total) * 100) : 0;
+
+            document.getElementById('totalCount').textContent = total;
+            document.getElementById('pendingCount').textContent = pending;
+            document.getElementById('approvedCount').textContent = approved;
+            document.getElementById('rejectedCount').textContent = rejected;
+            document.getElementById('progressPercent').textContent = progress + '%';
+        }
+
+        // Export functions
+        function exportApproved() {
+            const approved = allChanges.filter(c => c.status === 'approved');
+            if (approved.length === 0) {
+                alert('No approved changes to export');
+                return;
+            }
+            document.getElementById('exportCount').textContent = approved.length;
+            document.getElementById('exportModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('exportModal').classList.remove('active');
+        }
+
+        function downloadExport() {
+            const approved = allChanges.filter(c => c.status === 'approved');
+            const output = {
+                campaigns: approved.filter(c => c.type === 'campaign').map(c => c.data),
+                ad_groups: approved.filter(c => c.type === 'ad-group').map(c => c.data),
+                responsive_search_ads: approved.filter(c => c.type === 'rsa').map(c => c.data),
+                responsive_display_ads: approved.filter(c => c.type === 'rda').map(c => c.data),
+                negative_keywords: approved.filter(c => c.type === 'negative-keyword').map(c => c.data)
+            };
+
+            // Remove empty arrays
+            Object.keys(output).forEach(key => {
+                if (output[key].length === 0) delete output[key];
+            });
+
+            const blob = new Blob([JSON.stringify(output, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `approved_changes_${new Date().toISOString().split('T')[0]}.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+            closeModal();
+        }
+
+        async function downloadCSVs() {
+            const approved = allChanges.filter(c => c.status === 'approved');
+            const output = {
+                campaigns: approved.filter(c => c.type === 'campaign').map(c => c.data),
+                ad_groups: approved.filter(c => c.type === 'ad-group').map(c => c.data),
+                responsive_search_ads: approved.filter(c => c.type === 'rsa').map(c => c.data),
+                responsive_display_ads: approved.filter(c => c.type === 'rda').map(c => c.data),
+                negative_keywords: approved.filter(c => c.type === 'negative-keyword').map(c => c.data)
+            };
+
+            // Remove empty arrays
+            Object.keys(output).forEach(key => {
+                if (output[key].length === 0) delete output[key];
+            });
+
+            try {
+                const response = await fetch('/api/generate-csv', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(output)
+                });
+
+                if (!response.ok) {
+                    throw new Error('Server error: ' + response.status);
+                }
+
+                const blob = await response.blob();
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `approved_bulk_upload_${new Date().toISOString().split('T')[0]}.zip`;
+                a.click();
+                URL.revokeObjectURL(url);
+                closeModal();
+            } catch (err) {
+                // Fallback if server not running
+                if (err.message.includes('Failed to fetch') || err.message.includes('NetworkError')) {
+                    alert('CSV export requires running the Python server.\n\nRun: python bulk_approval_server.py\n\nThen refresh this page.\n\nFor now, downloading JSON instead.');
+                    downloadExport();
+                } else {
+                    alert('Error generating CSVs: ' + err.message);
+                }
+            }
+        }
+    </script>
+</body>
+</html>

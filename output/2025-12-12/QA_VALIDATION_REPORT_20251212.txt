@@ -1,0 +1,360 @@
+################################################################################
+#                                                                              #
+#           GOOGLE ADS BULK UPLOAD QA VALIDATION REPORT                       #
+#                                                                              #
+################################################################################
+
+Date: 2025-12-12
+Output Directory: /Users/zachary/Documents/Goolge Ad Changes/output/2025-12-12/
+Validator: QA Specialist Agent
+
+================================================================================
+                           EXECUTIVE SUMMARY
+================================================================================
+
+FINAL STATUS: *** REJECTED ***
+
+CRITICAL BLOCKERS FOUND: 3
+  1. NEGATIVE KEYWORDS: All 40 have Level='Campaign' instead of 'Ad group'
+  2. NEGATIVE KEYWORDS: All 40 missing ad group assignments
+  3. OUTPUT COVERAGE: Only 1/5 expected ad groups delivered (80% incomplete)
+
+================================================================================
+                      1. SUMMARY TABLE - PASS/FAIL/WARNING
+================================================================================
+
+Category                    Expected    Actual    Status       Issues
+--------------------------------------------------------------------------
+Positive Keywords           230         38        FAIL         192 missing (83%)
+  - CA | CHVAC | Phrase     ~38         0         FAIL         Not delivered
+  - CA | CHVAC | Exact      ~23         0         FAIL         Not delivered
+  - CA | Mini-Split | Phrase ~37        0         FAIL         Not delivered
+  - CA | BB | Phrase        ~35         38        WARNING      3 extra, slightly over
+  - CA | IF | Phrase        ~37         0         FAIL         Not delivered
+
+Negative Keywords           240         40        REJECTED     200 missing (83%)
+  - Level Validation        All='Ad group' All='Campaign' BLOCKER  100% incorrect
+  - Ad Group Assignment     All required  0 assigned   BLOCKER  100% missing
+  - CA | CHVAC | Phrase     50          0         FAIL         Not delivered
+  - CA | CHVAC | Exact      40          0         FAIL         Not delivered
+  - CA | Mini-Split | Phrase 47         0         FAIL         Not delivered
+  - CA | BB | Phrase        51          0         FAIL         Not delivered
+  - CA | IF | Phrase        52          0         FAIL         Not delivered
+
+RSA Updates                 13 headlines 15 headlines FAIL      Wrong scope
+  - CA | IF | Phrase        1 headline  0         FAIL         Not delivered
+  - CA | CHVAC | Phrase     7 headlines 0         FAIL         Not delivered
+  - CA | CHVAC | Exact      2 headlines 0         FAIL         Not delivered
+  - CA | BB | Phrase        3 headlines 15 (full RSA) WARNING   Full RSA instead of updates
+
+================================================================================
+                  2. CHARACTER COUNT VERIFICATION - RSA HEADLINES
+================================================================================
+
+Ad Group: CA | BB | Phrase
+Final URL: https://getmysa.com/pages/thermostats/mysa-baseboard
+
+Headline Validation:
+  H1:  [21 chars] [PASS] Mysa Smart Thermostat
+  H2:  [26 chars] [PASS] Control Electric Baseboard
+  H3:  [25 chars] [PASS] Save 25% On Heating Bills
+  H4:  [25 chars] [PASS] WiFi Baseboard Thermostat
+  H5:  [24 chars] [PASS] Canadian-Made Smart Tech
+  H6:  [25 chars] [PASS] Works With Alexa & Google
+  H7:  [21 chars] [PASS] Easy DIY Installation
+  H8:  [21 chars] [PASS] Smart Heating Control
+  H9:  [21 chars] [PASS] Shop Mysa Thermostats
+  H10: [24 chars] [PASS] Energy-Saving Thermostat
+  H11: [18 chars] [PASS] HomeKit Compatible
+  H12: [18 chars] [PASS] No C-Wire Required
+  H13: [21 chars] [PASS] Schedule Your Heating
+  H14: [21 chars] [PASS] Geofencing Technology
+  H15: [16 chars] [PASS] Smart Home Ready
+
+CHARACTER COUNT CHECK: PASSED
+All headlines are under 30 character limit.
+
+================================================================================
+                        3. COMPLETE VALIDATION CHECKLIST
+================================================================================
+
+NEGATIVE KEYWORDS (CRITICAL)
+  [✗] ALL must have level: "Ad group" - BLOCKER
+      → All 40 keywords have Level="Campaign" (should be "Ad group")
+  [✗] ALL must specify ad_group name - BLOCKER
+      → All 40 keywords have empty ad_group field
+  [✓] Max 80 characters each
+  [✓] Valid match types (Exact match, Phrase match)
+  [✗] No duplicates per ad group - CANNOT VERIFY
+      → No ad groups assigned
+  [✗] 40+ per ad group (WARNING if less) - FAIL
+      → 0 keywords per ad group (all at campaign level)
+
+POSITIVE KEYWORDS
+  [✓] Max 80 characters each
+  [✓] Valid match types
+  [✓] Campaign exists: "S | Generic | CA | All Products | EN"
+  [?] Ad groups exist in campaign - PARTIAL
+      → Only CA | BB | Phrase has keywords (4 other ad groups missing)
+  [✓] No duplicates within same ad group
+  [✗] 30+ per ad group - WARNING
+      → CA | BB | Phrase: 38 keywords (OK)
+      → Other 4 ad groups: 0 keywords each (MISSING)
+
+RSAs
+  [✓] ALL headlines MUST be under 30 characters
+  [✓] Valid final URLs matching product/country
+  [✗] URL fix flagged for CA | IF | Phrase - N/A
+      → CA | IF | Phrase RSA not delivered
+  [✗] Expected 4 ad groups with headline updates - FAIL
+      → Only 1 ad group (CA | BB | Phrase) delivered
+      → Missing: CA | IF | Phrase, CA | CHVAC | Phrase, CA | CHVAC | Exact
+
+================================================================================
+                      4. ISSUES BY SEVERITY
+================================================================================
+
+*** BLOCKER (MUST FIX) ***
+
+  1. NEGATIVE KEYWORDS - INCORRECT LEVEL (40 instances)
+     Issue: All negative keywords have Level="Campaign"
+     Required: Level="Ad group"
+     Impact: Keywords will be applied at campaign level, affecting all ad groups
+             instead of being targeted to specific ad groups
+     Location: /Users/zachary/Documents/Goolge Ad Changes/output/2025-12-12/
+               negative_keywords_20251212_125507.csv (lines 2-41)
+
+  2. NEGATIVE KEYWORDS - MISSING AD GROUP ASSIGNMENT (40 instances)
+     Issue: All negative keywords have empty "Ad group" field
+     Required: Each keyword must specify target ad group
+     Impact: Cannot target negative keywords to specific ad groups
+     Location: Same file, all 40 records
+
+  3. INCOMPLETE OUTPUT - COVERAGE GAP
+     Issue: Only 1 of 5 expected ad groups delivered
+     Expected: 5 ad groups (CA | CHVAC | Phrase, CA | CHVAC | Exact,
+               CA | Mini-Split | Phrase, CA | BB | Phrase, CA | IF | Phrase)
+     Actual: 1 ad group (CA | BB | Phrase only)
+     Missing: 192 positive keywords, 200 negative keywords, 10 RSA headline updates
+
+*** ERROR (HIGH PRIORITY) ***
+
+  4. MISSING POSITIVE KEYWORDS (192 instances)
+     Expected: 230 keywords across 5 ad groups
+     Actual: 38 keywords in 1 ad group
+     Missing ad groups:
+       - CA | CHVAC | Phrase: ~38 keywords missing
+       - CA | CHVAC | Exact: ~23 keywords missing
+       - CA | Mini-Split | Phrase: ~37 keywords missing
+       - CA | IF | Phrase: ~37 keywords missing
+       - CA | BB | Phrase: ~35 expected, 38 delivered (3 extra - acceptable)
+
+  5. MISSING RSA UPDATES (10 headline updates)
+     Expected: 13 new headlines across 4 ad groups
+     Actual: 1 full RSA (15 headlines) for CA | BB | Phrase only
+     Missing:
+       - CA | IF | Phrase: 1 new headline + URL fix
+       - CA | CHVAC | Phrase: 7 new headlines
+       - CA | CHVAC | Exact: 2 new headlines
+
+*** WARNING (MEDIUM PRIORITY) ***
+
+  6. RSA SCOPE MISMATCH - CA | BB | Phrase
+     Expected: 3 new headlines to ADD to existing RSA
+     Actual: Complete RSA with 15 headlines (appears to be new/replacement)
+     Impact: May overwrite existing RSA instead of adding new headlines
+     Note: Character counts are valid (all under 30 chars)
+
+  7. NEGATIVE KEYWORDS - INCOMPLETE SET
+     Expected: 240 negative keywords (40-52 per ad group across 5 ad groups)
+     Actual: 40 negative keywords (all at campaign level, no ad group targeting)
+     Missing: 200 negative keywords
+
+================================================================================
+                         5. DETAILED FINDINGS
+================================================================================
+
+FILE: positive_keywords_20251212_125507.csv
+Status: INCOMPLETE
+Total Records: 38 (Expected: 230)
+Coverage: 16.5% complete
+
+Issues:
+  - Only 1 of 5 ad groups included (CA | BB | Phrase)
+  - Missing 4 ad groups entirely:
+    * CA | CHVAC | Phrase
+    * CA | CHVAC | Exact
+    * CA | Mini-Split | Phrase
+    * CA | IF | Phrase
+  - 192 keywords missing from output
+
+Valid aspects:
+  ✓ All keywords under 80 character limit
+  ✓ Campaign name correct: "S | Generic | CA | All Products | EN"
+  ✓ Match types valid (Exact match, Phrase match, Broad match)
+  ✓ Format follows Google Ads bulk upload template
+
+--------------------------------------------------------------------------------
+
+FILE: negative_keywords_20251212_125507.csv
+Status: REJECTED
+Total Records: 40 (Expected: 240)
+Coverage: 16.7% complete
+
+CRITICAL ISSUES:
+  ✗ Level field: All set to "Campaign" (MUST be "Ad group")
+  ✗ Ad group field: All empty (MUST be populated)
+
+Sample of incorrect records (first 5):
+  Line 2:  "gas furnace" - Level=Campaign, Ad group=(empty)
+  Line 3:  "oil furnace" - Level=Campaign, Ad group=(empty)
+  Line 4:  "central heating" - Level=Campaign, Ad group=(empty)
+  Line 5:  "central air" - Level=Campaign, Ad group=(empty)
+  Line 6:  "hvac system" - Level=Campaign, Ad group=(empty)
+
+Required fix:
+  1. Change ALL "Level" values from "Campaign" to "Ad group"
+  2. Populate "Ad group" field with appropriate ad group name for each keyword
+  3. Distribute 40 keywords across 5 ad groups as specified:
+     - CA | CHVAC | Phrase: 50 keywords
+     - CA | CHVAC | Exact: 40 keywords
+     - CA | Mini-Split | Phrase: 47 keywords
+     - CA | BB | Phrase: 51 keywords
+     - CA | IF | Phrase: 52 keywords
+
+Valid aspects:
+  ✓ All keywords under 80 character limit
+  ✓ Match types valid (Exact match, Phrase match)
+  ✓ Format follows template structure
+
+--------------------------------------------------------------------------------
+
+FILE: responsive_search_ads_20251212_125507.csv
+Status: INCOMPLETE
+Total Records: 1 RSA (Expected: Updates to 4 RSAs with 13 new headlines)
+Coverage: 25% ad groups covered, unclear if updates or replacement
+
+Issues:
+  - Only 1 ad group (CA | BB | Phrase) has RSA output
+  - Appears to be full RSA (15 headlines) rather than headline additions
+  - Missing RSA updates for 3 ad groups:
+    * CA | IF | Phrase (1 new headline + URL fix needed)
+    * CA | CHVAC | Phrase (7 new headlines)
+    * CA | CHVAC | Exact (2 new headlines)
+
+Valid aspects:
+  ✓ All 15 headlines pass character count (≤30 chars each)
+  ✓ Final URL valid: https://getmysa.com/pages/thermostats/mysa-baseboard
+  ✓ Campaign correct: "S | Generic | CA | All Products | EN"
+  ✓ Ad group exists in campaign
+  ✓ Headlines are distinct and varied
+
+Special note on CA | IF | Phrase:
+  Expected new headline: "11,000+ 5-Star Reviews" (22 chars)
+  Expected URL fix: https://getmysa.com/pages/thermostats/mysa-in-floor
+  Status: NOT DELIVERED
+
+================================================================================
+                         6. EXPECTED VS ACTUAL SUMMARY
+================================================================================
+
+Component                Expected             Actual              Delta
+------------------------------------------------------------------------------
+Positive Keywords        230 across 5 AGs     38 in 1 AG         -192 (-83%)
+Negative Keywords        240 across 5 AGs     40 (no AGs)        -200 (-83%)
+RSA Updates              4 AGs, 13 headlines  1 AG, 15 headlines -3 AGs
+
+Ad Group Coverage:
+  Expected: CA | CHVAC | Phrase, CA | CHVAC | Exact, CA | Mini-Split | Phrase,
+            CA | BB | Phrase, CA | IF | Phrase (5 total)
+  Actual:   CA | BB | Phrase only (1 total)
+  Missing:  4 ad groups (80% of expected delivery)
+
+================================================================================
+                         7. RECOMMENDATIONS
+================================================================================
+
+IMMEDIATE ACTIONS REQUIRED (TO UNBLOCK):
+
+1. FIX NEGATIVE KEYWORDS FILE - BLOCKER
+   Action: Regenerate negative_keywords_20251212_125507.csv with:
+   - Level field = "Ad group" for ALL 240 keywords (not "Campaign")
+   - Ad group field populated with target ad group for each keyword
+   - Distribution: 40-52 keywords per ad group across 5 ad groups
+
+2. COMPLETE MISSING AD GROUPS - BLOCKER
+   Action: Generate remaining 4 ad groups worth of content:
+   - CA | CHVAC | Phrase: ~38 positive, 50 negative, 7 RSA headline updates
+   - CA | CHVAC | Exact: ~23 positive, 40 negative, 2 RSA headline updates
+   - CA | Mini-Split | Phrase: ~37 positive, 47 negative
+   - CA | IF | Phrase: ~37 positive, 52 negative, 1 RSA headline + URL fix
+
+3. CLARIFY RSA OUTPUT SCOPE
+   Question: Should RSA file contain:
+   a) Only NEW headlines to be added to existing RSAs, OR
+   b) Complete RSA replacement ads with all headlines?
+
+   Current output suggests (b), but requirements specified (a) with specific
+   counts of NEW headlines to add.
+
+VALIDATION BEFORE RESUBMISSION:
+
+□ All negative keywords have Level="Ad group"
+□ All negative keywords have ad_group field populated
+□ All 5 ad groups present in positive keywords file
+□ All 5 ad groups present in negative keywords file
+□ Keyword counts per ad group meet minimums (30+ positive, 40+ negative)
+□ RSA updates cover all 4 expected ad groups
+□ All RSA headlines under 30 characters
+□ CA | IF | Phrase URL corrected to mysa-in-floor
+
+================================================================================
+                            8. FILE LOCATIONS
+================================================================================
+
+Input:
+  /Users/zachary/Documents/Goolge Ad Changes/input/
+    Mysa++16_Campaigns+115_Ad groups+5_Asset groups+2025-12-12.csv
+
+Output (REJECTED):
+  /Users/zachary/Documents/Goolge Ad Changes/output/2025-12-12/
+    positive_keywords_20251212_125507.csv
+    negative_keywords_20251212_125507.csv
+    responsive_search_ads_20251212_125507.csv
+    mysa_account.json
+
+Templates:
+  /Users/zachary/Documents/Goolge Ad Changes/templates/
+    ad_group_negative_keyword_template.csv
+    responsive_search_ad_template.csv
+
+================================================================================
+                              FINAL STATUS
+================================================================================
+
+STATUS: *** REJECTED ***
+
+Reason: Multiple critical blockers prevent upload to Google Ads:
+  1. All negative keywords incorrectly set to Campaign level (BLOCKER)
+  2. All negative keywords missing ad group assignments (BLOCKER)
+  3. 80% of expected content not delivered (BLOCKER)
+
+The current output CANNOT be uploaded to Google Ads without:
+  - Fixing all 40 negative keyword level assignments
+  - Completing remaining 4 ad groups (192 positive, 200 negative keywords)
+  - Clarifying and completing RSA update requirements
+
+Approval requires:
+  - All BLOCKERs resolved
+  - All 5 ad groups fully populated
+  - Negative keyword level = "Ad group" for ALL records
+  - Ad group field populated for ALL negative keywords
+  - Minimum keyword counts met per ad group
+
+================================================================================
+
+Report generated: 2025-12-12
+QA Agent: Claude (Sonnet 4.5)
+Next steps: Return to agents for regeneration with corrected specifications
+
+################################################################################
